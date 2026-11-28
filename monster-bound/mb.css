@@ -29,12 +29,13 @@ body.mb a:hover { color: var(--mb-gold-hi); }
 
 /* Header */
 .mb-header { position: absolute; inset: 0 0 auto; z-index: 2; }
-.mb-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
+.mb-header { background: rgba(18,13,9,.94); border-bottom: 1px solid var(--mb-line); }
+.mb-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
 .mb-brand { display: flex; align-items: center; gap: 12px; color: var(--mb-cream) !important; text-decoration: none; font-weight: 700; font-size: 1rem; letter-spacing: .04em; line-height: 1; white-space: nowrap; }
-.mb-brand .pg-mark { width: 36px; height: 36px; display: block; flex: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.5)); }
+.mb-brand .pg-mark { width: 34px; height: 34px; flex: none; display: flex; align-items: center; justify-content: center; box-sizing: border-box; border: 1.5px solid var(--mb-gold); border-radius: 6px; color: var(--mb-gold); font-size: 13px; font-weight: 700; letter-spacing: .06em; line-height: 1; padding: 0 0 1px .06em; }
 .mb-header nav { display: flex; align-items: center; gap: 26px; }
 /* Each link cancels its own trailing letter-spacing, so the menu ends flush with the content edge. */
-.mb-header nav a { display: block; line-height: 1; padding: 6px 0; margin-right: -.14em; color: var(--mb-cream); opacity: .85; text-decoration: none; font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
+.mb-header nav a { display: block; line-height: 1; white-space: nowrap; padding: 6px 0; transform: translateY(-.5px); margin-right: -.14em; color: var(--mb-cream); opacity: .85; text-decoration: none; font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
 .mb-header nav a:hover { opacity: 1; color: var(--mb-gold-hi); }
 
 /* Hero on the walnut table */
@@ -190,11 +191,11 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
 .mb-footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; padding-top: 24px; padding-bottom: 32px; }
 .mb-footer a { color: #8d7d66 !important; }
 
+@media (max-width: 760px) { .mb-header nav a.hide-sm { display: none; } }
 @media (max-width: 600px) {
   body.mb { font-size: 16px; }
   .mb-header nav { gap: 16px; }
   .mb-header nav a { letter-spacing: .1em; margin-right: -.1em; }
-  .mb-header nav a.hide-sm { display: none; }
   .mb-hero { padding-top: 100px; }
   .mb-btn { width: 100%; max-width: 320px; }
   .mb-section { padding-top: 56px; }
