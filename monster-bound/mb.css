@@ -30,9 +30,11 @@ body.mb a:hover { color: var(--mb-gold-hi); }
 /* Header */
 .mb-header { position: absolute; inset: 0 0 auto; z-index: 2; }
 .mb-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
-.mb-brand { display: flex; align-items: center; gap: 10px; color: var(--mb-cream) !important; text-decoration: none; font-weight: 700; font-size: .95rem; letter-spacing: .04em; }
-.mb-brand .brand-mark { width: 26px; height: 26px; border-radius: 7px; background: rgba(0,0,0,.45); border: 1px solid var(--mb-gold-lo); color: var(--mb-gold); display: grid; place-items: center; font-size: .72rem; }
-.mb-header nav a { color: var(--mb-cream); opacity: .85; text-decoration: none; font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; margin-left: 22px; }
+.mb-brand { display: flex; align-items: center; gap: 12px; color: var(--mb-cream) !important; text-decoration: none; font-weight: 700; font-size: 1rem; letter-spacing: .04em; line-height: 1; white-space: nowrap; }
+.mb-brand .pg-mark { width: 36px; height: 36px; display: block; flex: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.5)); }
+.mb-header nav { display: flex; align-items: center; gap: 26px; }
+/* Each link cancels its own trailing letter-spacing, so the menu ends flush with the content edge. */
+.mb-header nav a { display: block; line-height: 1; padding: 6px 0; margin-right: -.14em; color: var(--mb-cream); opacity: .85; text-decoration: none; font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
 .mb-header nav a:hover { opacity: 1; color: var(--mb-gold-hi); }
 
 /* Hero on the walnut table */
@@ -170,6 +172,17 @@ body.mb h2 {
 .mb-steps .mb-btn { margin-top: 14px; }
 .mb-feedback { max-width: 760px; margin: 22px auto 0; text-align: center; color: var(--mb-muted); }
 
+/* Privacy policy page: a short hero, then the policy on a panel */
+.mb-hero.mb-hero-short { padding: 110px 0 56px; }
+.mb-hero-short .mb-eyebrow { display: block; font-family: "Cinzel Decorative", "Noto Serif", serif; font-weight: 700; font-size: 1.05rem; letter-spacing: .06em; color: var(--mb-gold); margin-bottom: 6px; }
+.mb-hero-short .mb-title { font-size: clamp(2.1rem, 6vw, 3.4rem); }
+.mb-policy { max-width: 46em; margin: 0 auto; padding: 34px 38px; }
+.mb-policy .mb-updated { color: var(--mb-muted); font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 18px; }
+body.mb .mb-policy h2 { text-align: left; font-size: 1rem; letter-spacing: .12em; margin: 30px 0 8px; }
+body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
+.mb-policy p { margin: 0 0 12px; color: var(--mb-cream); }
+@media (max-width: 600px) { .mb-policy { padding: 24px 20px; } }
+
 /* Credits and footer */
 .mb-credit { max-width: 50em; margin: 64px auto 0; text-align: center; color: #8d7d66; font-size: .85rem; }
 .mb-credit.mb-disclaimer { margin-top: 12px; font-size: .8rem; font-style: italic; }
@@ -179,7 +192,8 @@ body.mb h2 {
 
 @media (max-width: 600px) {
   body.mb { font-size: 16px; }
-  .mb-header nav a { margin-left: 14px; letter-spacing: .1em; }
+  .mb-header nav { gap: 16px; }
+  .mb-header nav a { letter-spacing: .1em; margin-right: -.1em; }
   .mb-header nav a.hide-sm { display: none; }
   .mb-hero { padding-top: 100px; }
   .mb-btn { width: 100%; max-width: 320px; }
