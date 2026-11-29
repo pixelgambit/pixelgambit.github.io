@@ -1,27 +1,5 @@
 /* Optional visitor tools. Links, screenshots and installation guidance work without JavaScript. */
 (() => {
-  const checkboxes = [...document.querySelectorAll('.mb-step-check input')];
-  const progress = document.querySelector('.mb-checklist-progress');
-  const reset = document.querySelector('#reset-test-checklist');
-  if (!checkboxes.length || !progress || !reset) return;
-  const update = () => {
-    const checked = checkboxes.filter(input => input.checked).length;
-    document.querySelector('#test-progress').textContent = `${checked} of ${checkboxes.length} steps checked`;
-    reset.hidden = checked === 0;
-    for (const input of checkboxes) input.closest('li').classList.toggle('is-complete', input.checked);
-  };
-  progress.hidden = false;
-  for (const input of checkboxes) input.addEventListener('change', update);
-  reset.addEventListener('click', () => {
-    for (const input of checkboxes) input.checked = false;
-    update();
-    checkboxes[0].focus();
-  });
-  window.addEventListener('pageshow', update);
-  update();
-})();
-
-(() => {
   const bar = document.querySelector('.mb-mobile-join');
   const hero = document.querySelector('#hero-join');
   const join = document.querySelector('#join');
