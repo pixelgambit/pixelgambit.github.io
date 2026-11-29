@@ -248,6 +248,7 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
   .mb-header nav a { font-size: .72rem; letter-spacing: .08em; }
 }
 @media (max-width: 600px) {
+  .mb-header .mb-brand-name { display: none; }
   .mb-header nav { gap: 14px; }
   .mb-header nav .mb-social span { display: none; }
   .mb-header nav a.mb-social { justify-content: center; min-width: 44px; }
