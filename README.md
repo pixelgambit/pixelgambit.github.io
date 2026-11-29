@@ -27,3 +27,5 @@ Plain HTML and CSS, no build step.
 - Gallery links must work without JavaScript. New screenshots also need full-size WebP/JPG sources, alt text and captions for the optional viewer.
 - enhancements.js handles the checklist, mobile join bar, gallery and on-demand trailer. mb.js handles reveals only. Reduced motion must not disable visitor tools.
 - YouTube and Discord links open new tabs with rel=noopener. The embedded trailer loads only after the visitor presses Play.
+
+- Signup return controls copy the canonical production #join URL. Keep the readonly manual-copy fallback and desktop QR payload in sync if this route changes. The QR is a local SVG; see assets/monster-bound/OPTIMIZATION.md for generation and verification details.

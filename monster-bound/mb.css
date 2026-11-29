@@ -335,3 +335,23 @@ body:has(.mb-lightbox[open]) .mb-mobile-join { visibility: hidden; }
 .mb-trailer-link { margin: 14px 0 0; font-size: .85rem; }
 
 .mb-lightbox:not([open]) { display: none; }
+
+/* Keep a direct signup URL available even without clipboard access or JavaScript. */
+.mb-return-tools { max-width: 760px; margin: 0 auto 24px; }
+.mb-return-copy { min-width: 0; }
+.mb-return-tools h3 { margin: 0 0 8px; color: var(--mb-gold-hi); }
+.mb-return-tools p { margin: 0; color: var(--mb-muted); font-size: .9rem; }
+.mb-copy-label { display: block; color: var(--mb-cream); font-size: .8rem; margin: 18px 0 6px; }
+.mb-copy-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.mb-signup-link { width: 100%; min-width: 0; min-height: 44px; font: inherit; font-size: .82rem; color: var(--mb-cream); background: var(--mb-ink); border: 1px solid var(--mb-line); border-radius: 8px; padding: 10px 12px; }
+.mb-signup-link:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 3px; }
+.mb-copy-button[hidden] { display: none; }
+.mb-copy-button:disabled { cursor: wait; opacity: .8; }
+.mb-return-tools .mb-copy-feedback { margin-top: 12px; min-height: 2.8em; font-size: .8rem; }
+.mb-signup-qr { display: none; }
+@media (min-width: 900px) {
+  .mb-return-tools { display: grid; grid-template-columns: minmax(0, 1fr) 180px; align-items: center; gap: 28px; }
+  .mb-signup-qr { display: block; width: 180px; margin: 0; }
+  body.mb .mb-signup-qr img { display: block; width: 180px; height: 180px; background: #fff; }
+  .mb-signup-qr figcaption { color: var(--mb-muted); font-size: .75rem; text-align: center; margin-top: 10px; }
+}

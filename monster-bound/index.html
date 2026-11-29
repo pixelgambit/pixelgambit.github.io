@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/monster-bound/walnut.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="preload" href="../assets/monster-bound/fonts/CinzelDecorative-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="mb.css?v=16">
+  <link rel="stylesheet" href="mb.css?v=17">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -326,6 +326,22 @@
           <span class="dot" aria-hidden="true"></span>
           <p><strong>The Android test is open.</strong> Installation is immediate for some people. Others need to wait after joining the group before Google Play recognises their access. If the app isn't available yet, stay in the group and try again later.</p>
         </div>
+        <div class="mb-panel mb-return-tools">
+          <div class="mb-return-copy">
+            <h3>Need to come back later?</h3>
+            <p>Save the signup link so you can try again after Google Play has updated your access. It brings you back to all three steps.</p>
+            <label class="mb-copy-label" for="signup-return-url">Signup link</label>
+            <div class="mb-copy-row">
+              <input class="mb-signup-link" id="signup-return-url" type="text" value="https://pixelgambit.github.io/monster-bound/#join" readonly spellcheck="false" autocapitalize="off" aria-describedby="signup-copy-feedback">
+              <button class="mb-btn gold small mb-copy-button" id="copy-signup-link" type="button" hidden>Copy signup link</button>
+            </div>
+            <p class="mb-copy-feedback" id="signup-copy-feedback" role="status" aria-live="polite">Copy this link into your notes or a message to yourself.</p>
+          </div>
+          <figure class="mb-signup-qr">
+            <img src="../assets/monster-bound/signup-qr.svg" alt="QR code to open the Monster Bound signup steps on your phone" width="180" height="180" loading="lazy" decoding="async">
+            <figcaption>On a computer? Scan with your phone's camera to open these steps.</figcaption>
+          </figure>
+        </div>
         <p class="mb-checklist-note">Tick the steps as you go. Your checklist lasts for this visit.</p>
         <p class="mb-checklist-progress" hidden><span id="test-progress" role="status" aria-live="polite">0 of 3 steps checked</span><button id="reset-test-checklist" type="button" hidden>Reset checklist</button></p>
         <ol class="mb-steps">
@@ -406,6 +422,6 @@
     <p class="mb-viewer-help">Swipe or use the arrows to browse. Press Escape or Close to return.</p>
   </dialog>
   <script src="mb.js?v=4" defer></script>
-  <script src="enhancements.js?v=1" defer></script>
+  <script src="enhancements.js?v=2" defer></script>
 </body>
 </html>

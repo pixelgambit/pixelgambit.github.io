@@ -21,3 +21,9 @@ Encoded with FFmpeg libwebp, quality 86. Gallery images have a full-size WebP an
 | settings.jpg | 24cbfa8819bb9d71d309b668fc658343df8082a23058e3d926dfde3f7c92589f | settings.webp | 4ba313f363465e03e1df285669c1282b841c551eb8599c9c9df53074ea6c809b |
 | settings.jpg | 24cbfa8819bb9d71d309b668fc658343df8082a23058e3d926dfde3f7c92589f | settings-800.webp | 2fd1dd1511c042089044b598d4a5a4b925458131df41b85b7c439787b7a9e9cb |
 | walnut.jpg | f9e8e97b13c97d5bf2ad2c08bfa6a9dd0c44daf7c0b58381e0fb873812d2a22e | walnut.webp | f5540ab1acddae98de2cc0cf49454a307ce197661f3f427c2d25deaf279c3e24 |
+
+## Signup QR code
+
+signup-qr.svg is a functional QR code, generated locally on 2026-11-29 with qrcode 1.5.4 (https://github.com/soldair/node-qrcode). Encodes exactly: https://pixelgambit.github.io/monster-bound/#join . Error correction Q, four-module white quiet zone, black modules on white, 180px square. It returns to the complete signup instructions rather than skipping group membership and opt-in. No remote QR service, tracker or runtime QR package is used. No artwork was generated. SHA-256: 4d3ff8b52da0fcb7ed63087e81f4f6508c22a91f1b37484c1d58f647fdb23f3a.
+
+An independent jsQR 1.4.0 decoder read the same payload from a PNG encoded with the identical options. QR generation/decoding packages are temporary tooling outside this repository.

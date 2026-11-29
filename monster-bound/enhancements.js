@@ -116,3 +116,32 @@
     frame.focus();
   }, {once: true});
 })();
+
+// Copy the canonical signup route, with an honest manual-copy fallback.
+(() => {
+  const field = document.querySelector('#signup-return-url');
+  const button = document.querySelector('#copy-signup-link');
+  const feedback = document.querySelector('#signup-copy-feedback');
+  if (!field || !button || !feedback) return;
+  button.hidden = false;
+  const selectLink = () => {
+    field.focus();
+    field.select();
+    field.setSelectionRange(0, field.value.length);
+  };
+  field.addEventListener('click', selectLink);
+  button.addEventListener('click', async () => {
+    button.disabled = true;
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error('Manual copy needed');
+      await navigator.clipboard.writeText(field.value);
+      button.textContent = 'Copy again';
+      feedback.textContent = 'Copied. Paste it into your notes or a message to yourself so you can return later.';
+    } catch {
+      selectLink();
+      feedback.textContent = 'The link is selected. Use Copy on your keyboard, or touch and hold the link on your phone to copy it.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();
