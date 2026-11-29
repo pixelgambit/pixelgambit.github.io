@@ -217,13 +217,13 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
 
 /* Content stays visible to non-interactive readers. Entrance motion runs only when observed. */
 @keyframes mb-reveal {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html:has(body.mb) { scroll-behavior: smooth; }
   .mb-reveal-pending { opacity: 1; transform: none; }
-  .mb-reveal-visible { animation: mb-reveal 1450ms cubic-bezier(.16, 1, .3, 1) var(--mb-reveal-delay, 0ms) both; }
+  .mb-reveal-visible { animation: mb-reveal 2400ms cubic-bezier(.37, 0, .63, 1) var(--mb-reveal-delay, 0ms) both; }
 }
 @media (max-width: 1000px) {
   .mb-header nav { gap: 16px; }
