@@ -275,6 +275,13 @@ html:has(body.mb) { scrollbar-gutter: stable; }
 .mb-update p { color: var(--mb-muted); margin: 12px 0 0; }
 .mb-update .mb-update-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: .76rem; margin: 0; }
 .mb-update-meta span { color: var(--mb-gold); }
+.mb-update-art { grid-column: 1 / -1; display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: center; }
+.mb-wip { margin: 0; }
+.mb-wip a { display: block; border-radius: 10px; }
+.mb-wip a:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
+.mb-wip img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--mb-line); background: #fff; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
+.mb-wip figcaption { color: var(--mb-muted); font-size: .85rem; margin-top: 10px; text-align: center; }
+.mb-wip-label { display: block; color: var(--mb-gold); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 2px; }
 .mb-checklist-note, .mb-checklist-progress { max-width: 760px; margin: 0 auto 16px; text-align: center; color: var(--mb-muted); font-size: .88rem; }
 .mb-checklist-progress { display: flex; gap: 12px; justify-content: space-between; align-items: center; text-align: left; }
 .mb-checklist-progress[hidden], #reset-test-checklist[hidden] { display: none; }
@@ -309,6 +316,8 @@ html:has(.mb-lightbox[open]) { overflow: hidden; }
 body:has(.mb-lightbox[open]) .mb-mobile-join { visibility: hidden; }
 @media (max-width: 760px) {
   .mb-updates { grid-template-columns: 1fr; }
+  .mb-update-art { grid-template-columns: 1fr; gap: 20px; }
+  .mb-wip { max-width: 340px; margin: 0 auto; }
   body.mb-mobile-join-ready { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
   .mb-mobile-join { position: fixed; inset: auto 0 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(18, 13, 9, .98); border-top: 1px solid var(--mb-line); }
   .mb-mobile-join strong, .mb-mobile-join span { display: block; font-size: .8rem; }
