@@ -26,9 +26,10 @@
   <meta property="og:image:type" content="image/jpeg">
   <link rel="icon" href="../assets/monster-bound/favicon.ico" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" type="image/png" href="../assets/monster-bound/favicon-192.png" sizes="192x192">
+  <link rel="preload" href="../assets/monster-bound/walnut.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="preload" href="../assets/monster-bound/fonts/CinzelDecorative-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="mb.css?v=14">
+  <link rel="stylesheet" href="mb.css?v=15">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -164,8 +165,8 @@
         <a class="hide-sm" href="#how">How to play</a>
         <a href="#look">Screenshots</a>
         <a href="#join">Test</a>
-        <a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube"><img class="mb-social-icon" src="../assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
-        <a class="mb-social" href="https://discord.gg/ZThG7g8bFN" aria-label="Monster Bound on Discord"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21"><span>Discord</span></a>
+        <a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
+        <a class="mb-social" href="https://discord.gg/ZThG7g8bFN" aria-label="Monster Bound on Discord (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21"><span>Discord</span></a>
       </nav>
     </div>
   </header>
@@ -177,12 +178,19 @@
         <p class="mb-tagline">A free, offline roguelike card game for Android. Crawl through a 44-card dungeon: fight monsters, bind weapons and ration your potions, one room at a time.</p>
         <div class="mb-badges"><span>Android</span><span>Free</span><span>No ads</span><span class="live">Testers wanted</span></div>
         <div class="mb-actions">
-          <a class="mb-btn gold" href="#join">Become a tester</a>
+          <a class="mb-btn gold" id="hero-join" href="#join">Join the Android test</a>
           <a class="mb-btn" href="#how">How to play</a>
         </div>
-        <div class="mb-shot mb-video" id="trailer">
-          <iframe src="https://www.youtube-nocookie.com/embed/bQuC0HTsD5k?rel=0" title="Monster Bound Official Trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="mb-gameplay-intro">
+          <p class="mb-gameplay-hook">One deck. Twenty health. Every choice matters.</p>
+          <p>Deal four cards. Decide what to fight, what to keep and when to escape. Watch a run unfold in the trailer.</p>
         </div>
+        <div class="mb-shot mb-video mb-trailer-preview" id="trailer">
+          <picture><source type="image/webp" srcset="../assets/monster-bound/title-800.webp 800w, ../assets/monster-bound/title.webp 1600w" sizes="(min-width: 880px) 848px, calc(100vw - 32px)"><img src="../assets/monster-bound/title.jpg" alt="Monster Bound trailer preview: a fan of Classic playing cards on a dark wood table" width="1600" height="900" decoding="async"></picture>
+          <button class="mb-play-trailer" type="button" hidden><img src="../assets/social/youtube.png" alt="" width="40" height="28"><span>Play trailer</span></button>
+          <a class="mb-trailer-fallback" href="https://www.youtube.com/watch?v=bQuC0HTsD5k" target="_blank" rel="noopener">Watch trailer on YouTube &#8599;</a>
+        </div>
+        <p class="mb-trailer-link"><a href="https://www.youtube.com/watch?v=bQuC0HTsD5k" target="_blank" rel="noopener" aria-label="Watch the trailer on YouTube (opens in a new tab)">Watch on YouTube &#8599;</a></p>
       </div>
     </section>
 
@@ -236,15 +244,15 @@
       <div class="wrap">
         <span class="mb-kicker" aria-hidden="true">&#9824;&#xFE0E; <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> &#9827;&#xFE0E;</span>
         <h2>Monster Bound screenshots</h2>
-        <p class="mb-intro">Landscape and touch first, sized for a thumb, from wide phones to tablets.</p>
+        <p class="mb-intro">Landscape and touch first, sized for a thumb, from wide phones to tablets. Tap a screenshot to see it full size.</p>
         <div class="mb-gallery">
-          <figure class="wide"><picture><source type="image/webp" srcset="../assets/monster-bound/title-800.webp 800w, ../assets/monster-bound/title.webp 1600w" sizes="(min-width: 1040px) 1008px, calc(100vw - 32px)"><img src="../assets/monster-bound/title.jpg" alt="The title screen: a fan of playing cards, 10 to Ace, over the Monster Bound name on dark wood" loading="lazy" width="1600" height="900" decoding="async"></picture><figcaption>The title screen</figcaption></figure>
-          <figure><picture><source type="image/webp" srcset="../assets/monster-bound/room-of-four-800.webp 800w, ../assets/monster-bound/room-of-four.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/room-of-four.jpg" alt="A room of four playing cards on green felt: the Queen of Clubs, the 4 of Clubs, the 8 of Diamonds and the 6 of Hearts" loading="lazy" width="1600" height="900" decoding="async"></picture><figcaption>A new room: four cards, deal with three</figcaption></figure>
-          <figure><picture><source type="image/webp" srcset="../assets/monster-bound/card-viewer-800.webp 800w, ../assets/monster-bound/card-viewer.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/card-viewer.jpg" alt="The King of Spades shown large in the card viewer: a boss that hits for 13" loading="lazy" width="1600" height="900" decoding="async"></picture><figcaption>Tap the eye to see any card up close</figcaption></figure>
-          <figure><picture><source type="image/webp" srcset="../assets/monster-bound/bound-weapon-800.webp 800w, ../assets/monster-bound/bound-weapon.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/bound-weapon.jpg" alt="The 10 of Diamonds with the monsters it has beaten fanned behind it" loading="lazy" width="1600" height="900" decoding="async"></picture><figcaption>A bound weapon carries the monsters it has beaten</figcaption></figure>
-          <figure><picture><source type="image/webp" srcset="../assets/monster-bound/victory-800.webp 800w, ../assets/monster-bound/victory.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/victory.jpg" alt="VICTORY over the table, with a burst of gold suit symbols" loading="lazy" width="1600" height="900" decoding="async"></picture><figcaption>All 44 cards cleared</figcaption></figure>
-          <figure><picture><source type="image/webp" srcset="../assets/monster-bound/run-report-800.webp 800w, ../assets/monster-bound/run-report.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/run-report.jpg" alt="The run report: the result, how it ended and health through the run" loading="lazy" width="1600" height="900" decoding="async"></picture><figcaption>A report on every run</figcaption></figure>
-          <figure><picture><source type="image/webp" srcset="../assets/monster-bound/settings-800.webp 800w, ../assets/monster-bound/settings.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/settings.jpg" alt="Settings: blue and red card backs and a choice of real photographed tables" loading="lazy" width="1600" height="900" decoding="async"></picture><figcaption>Blue or red backs, and real photographed tables</figcaption></figure>
+          <figure class="wide"><a class="mb-gallery-open" href="../assets/monster-bound/title.jpg" aria-label="Enlarge screenshot: The title screen"><picture><source type="image/webp" srcset="../assets/monster-bound/title-800.webp 800w, ../assets/monster-bound/title.webp 1600w" sizes="(min-width: 1040px) 1008px, calc(100vw - 32px)"><img src="../assets/monster-bound/title.jpg" alt="The title screen: a fan of playing cards, 10 to Ace, over the Monster Bound name on dark wood" loading="lazy" width="1600" height="900" decoding="async"></picture><span class="mb-enlarge-hint" aria-hidden="true">View full size &#8599;</span></a><figcaption>The title screen</figcaption></figure>
+          <figure><a class="mb-gallery-open" href="../assets/monster-bound/room-of-four.jpg" aria-label="Enlarge screenshot: A new room: four cards, deal with three"><picture><source type="image/webp" srcset="../assets/monster-bound/room-of-four-800.webp 800w, ../assets/monster-bound/room-of-four.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/room-of-four.jpg" alt="A room of four playing cards on green felt: the Queen of Clubs, the 4 of Clubs, the 8 of Diamonds and the 6 of Hearts" loading="lazy" width="1600" height="900" decoding="async"></picture><span class="mb-enlarge-hint" aria-hidden="true">View full size &#8599;</span></a><figcaption>A new room: four cards, deal with three</figcaption></figure>
+          <figure><a class="mb-gallery-open" href="../assets/monster-bound/card-viewer.jpg" aria-label="Enlarge screenshot: Tap the eye to see any card up close"><picture><source type="image/webp" srcset="../assets/monster-bound/card-viewer-800.webp 800w, ../assets/monster-bound/card-viewer.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/card-viewer.jpg" alt="The King of Spades shown large in the card viewer: a boss that hits for 13" loading="lazy" width="1600" height="900" decoding="async"></picture><span class="mb-enlarge-hint" aria-hidden="true">View full size &#8599;</span></a><figcaption>Tap the eye to see any card up close</figcaption></figure>
+          <figure><a class="mb-gallery-open" href="../assets/monster-bound/bound-weapon.jpg" aria-label="Enlarge screenshot: A bound weapon carries the monsters it has beaten"><picture><source type="image/webp" srcset="../assets/monster-bound/bound-weapon-800.webp 800w, ../assets/monster-bound/bound-weapon.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/bound-weapon.jpg" alt="The 10 of Diamonds with the monsters it has beaten fanned behind it" loading="lazy" width="1600" height="900" decoding="async"></picture><span class="mb-enlarge-hint" aria-hidden="true">View full size &#8599;</span></a><figcaption>A bound weapon carries the monsters it has beaten</figcaption></figure>
+          <figure><a class="mb-gallery-open" href="../assets/monster-bound/victory.jpg" aria-label="Enlarge screenshot: All 44 cards cleared"><picture><source type="image/webp" srcset="../assets/monster-bound/victory-800.webp 800w, ../assets/monster-bound/victory.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/victory.jpg" alt="VICTORY over the table, with a burst of gold suit symbols" loading="lazy" width="1600" height="900" decoding="async"></picture><span class="mb-enlarge-hint" aria-hidden="true">View full size &#8599;</span></a><figcaption>All 44 cards cleared</figcaption></figure>
+          <figure><a class="mb-gallery-open" href="../assets/monster-bound/run-report.jpg" aria-label="Enlarge screenshot: A report on every run"><picture><source type="image/webp" srcset="../assets/monster-bound/run-report-800.webp 800w, ../assets/monster-bound/run-report.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/run-report.jpg" alt="The run report: the result, how it ended and health through the run" loading="lazy" width="1600" height="900" decoding="async"></picture><span class="mb-enlarge-hint" aria-hidden="true">View full size &#8599;</span></a><figcaption>A report on every run</figcaption></figure>
+          <figure><a class="mb-gallery-open" href="../assets/monster-bound/settings.jpg" aria-label="Enlarge screenshot: Blue or red backs, and real photographed tables"><picture><source type="image/webp" srcset="../assets/monster-bound/settings-800.webp 800w, ../assets/monster-bound/settings.webp 1600w" sizes="(min-width: 1040px) 491px, (min-width: 898px) calc((100vw - 58px) / 2), calc(100vw - 32px)"><img src="../assets/monster-bound/settings.jpg" alt="Settings: blue and red card backs and a choice of real photographed tables" loading="lazy" width="1600" height="900" decoding="async"></picture><span class="mb-enlarge-hint" aria-hidden="true">View full size &#8599;</span></a><figcaption>Blue or red backs, and real photographed tables</figcaption></figure>
         </div>
       </div>
     </section>
@@ -277,7 +285,7 @@
           </details>
           <details class="mb-panel">
             <summary>How do I install the Android test?</summary>
-            <p><a href="#join">Follow the three installation steps below</a>: join the Pixel Gambit testers group, opt in on Google Play and install from the testing page. Use the same Google account for the group and Play.</p>
+            <p><a href="#join">Follow the three installation steps below</a>: join the Pixel Gambit testers group, opt in on Google Play and install from the testing page. Use the same Google account for the group and Play. Access may work immediately or take time to update after you join. <a href="#test-help">See installation help</a> if the app is unavailable.</p>
           </details>
           <details class="mb-panel">
             <summary>Is Monster Bound a solo game like Scoundrel?</summary>
@@ -287,12 +295,24 @@
       </div>
     </section>
 
-    <section class="mb-section" id="next">
+    <section class="mb-section" id="next" aria-labelledby="updates-title">
       <div class="wrap">
         <span class="mb-kicker" aria-hidden="true">&#9824;&#xFE0E; <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> &#9827;&#xFE0E;</span>
-        <h2>Coming next: hand-drawn decks</h2>
-        <div class="mb-panel mb-human">
-          <p>A hand-drawn deck is in the works with a human artist, card by card: every monster, court card, weapon and potion. It will be an extra deck you can choose in Settings, and the Classic deck stays. No dates yet. Testers hear first. We're also looking for more artists for future decks: share your card art on the <a href="https://discord.gg/ZThG7g8bFN">Monster Bound Discord</a>.</p>
+        <h2 id="updates-title">News from the table</h2>
+        <p class="mb-intro">Development notes, test updates and a look at what's coming.</p>
+        <div class="mb-updates">
+          <article class="mb-panel mb-update">
+            <p class="mb-update-meta"><time datetime="2026-11-29">29 November 2026</time> <span>Artwork</span></p>
+            <h3>Coming next: hand-drawn decks</h3>
+            <p>A hand-drawn deck is in the works with a human artist, card by card: every monster, court card, weapon and potion. It will be an extra deck you can choose in Settings, and the Classic deck stays. No dates yet.</p>
+            <p>Work-in-progress previews will be shared here when they're ready. Testers hear first. We're also looking for more artists for future decks: share your card art on the <a href="https://discord.gg/ZThG7g8bFN" target="_blank" rel="noopener">Monster Bound Discord</a>.</p>
+          </article>
+          <article class="mb-panel mb-update">
+            <p class="mb-update-meta"><time datetime="2026-11-29">29 November 2026</time> <span>Tester help</span></p>
+            <h3>Waiting for Google Play access?</h3>
+            <p>Some testers can install as soon as they join the group. Others need to wait for Google Play to recognise their membership. If the testing page says the app isn't available, stay in the group and try again later with the same Google account.</p>
+            <p><a href="#test-help">Read the installation help</a> before giving up on the test.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -301,33 +321,58 @@
       <div class="wrap">
         <span class="mb-kicker" aria-hidden="true">&#9824;&#xFE0E; <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> &#9827;&#xFE0E;</span>
         <h2>Test Monster Bound on Android</h2>
-        <p class="mb-intro">Before Monster Bound can launch, Google Play needs at least 12 testers to keep it installed until Google approves it for release, so every tester really helps. You'll need an Android phone and the Google account you use for Play. You don't have to win, or even play much: opening it once a day is plenty.</p>
+        <p class="mb-intro">Help us test Monster Bound before launch. You'll need an Android phone and the same Google account for the testers group and Google Play. Follow these three steps, then keep the game installed until we announce that the test is finished.</p>
         <div class="mb-panel mb-status">
           <span class="dot" aria-hidden="true"></span>
-          <p><strong>The test is open now.</strong> Google has approved Monster Bound for testing on Google Play. Join the group, opt in and install: it takes about five minutes.</p>
+          <p><strong>The Android test is open.</strong> Installation is immediate for some people. Others need to wait after joining the group before Google Play recognises their access. If the app isn't available yet, stay in the group and try again later.</p>
         </div>
+        <p class="mb-checklist-note">Tick the steps as you go. Your checklist lasts for this visit.</p>
+        <p class="mb-checklist-progress" hidden><span id="test-progress" role="status" aria-live="polite">0 of 3 steps checked</span><button id="reset-test-checklist" type="button" hidden>Reset checklist</button></p>
         <ol class="mb-steps">
           <li class="mb-panel">
             <strong>Join the testers group</strong>
-            <p>Join the Pixel Gambit testers Google Group with the same Google account you use on your phone. If you use a different account, Google won't count you as a tester. Already in it for Fastline? Then you're all set for this step.</p>
-            <a class="mb-btn gold small" href="https://groups.google.com/g/pixelgambit-testers">Join the group</a>
+            <p>Join the Pixel Gambit testers Google Group with the Google account you use for Play. Already joined for Fastline? You can use the same membership.</p>
+            <a class="mb-btn gold small" href="https://groups.google.com/g/pixelgambit-testers" target="_blank" rel="noopener" aria-label="Join the testers group (opens in a new tab)">Join the group &#8599;</a>
+            <label class="mb-step-check"><input type="checkbox" name="test-group"> I've joined with my Play account</label>
           </li>
           <li class="mb-panel">
             <strong>Opt in on Google Play</strong>
-            <p>Open the testing page with the same Google account and tap "Become a tester". If it says the app isn't available, wait a few minutes after joining the group and try again.</p>
-            <a class="mb-btn gold small" href="https://play.google.com/apps/testing/com.pixelgambit.monsterbound">Open the testing page</a>
+            <p>Open the testing page with that same account and choose "Become a tester". If the app isn't available, wait and reopen this link later. Your group membership may not have reached Google Play yet.</p>
+            <a class="mb-btn gold small" href="https://play.google.com/apps/testing/com.pixelgambit.monsterbound" target="_blank" rel="noopener" aria-label="Open the testing page (opens in a new tab)">Open testing page &#8599;</a>
+            <label class="mb-step-check"><input type="checkbox" name="test-opt-in"> Google Play says I'm a tester</label>
           </li>
           <li class="mb-panel">
-            <strong>Install Monster Bound from Play</strong>
-            <p>Download it from the Play Store link on the testing page, then open it at least once.</p>
-          </li>
-          <li class="mb-panel">
-            <strong>Open it once a day until it's approved</strong>
-            <p>Keep it installed and open it once a day if you can, until Google approves it for release (usually about 3 weeks). I'll post in the group when it's approved. Uninstalling before then means you stop counting as a tester.</p>
+            <strong>Install and open Monster Bound</strong>
+            <p>Use the Play Store download link on the testing page, then open the game. If the store still says it isn't available, give access more time to update and try again later.</p>
+            <a class="mb-step-link" href="https://play.google.com/apps/testing/com.pixelgambit.monsterbound" target="_blank" rel="noopener">Return to the testing page <span class="mb-sr-only">(opens in a new tab)</span>&#8599;</a>
+            <label class="mb-step-check"><input type="checkbox" name="test-installed"> I've installed and opened the game</label>
           </li>
         </ol>
-        <p class="mb-feedback"><strong>Found a bug or have an idea?</strong> Post it on the <a href="https://discord.gg/ZThG7g8bFN">Monster Bound Discord</a>, use "Send feedback" on Monster Bound's Play Store page, or email <a href="mailto:ericdekock@gmail.com">ericdekock@gmail.com</a>. Every note is read.</p>
-        <p class="mb-discord-action"><a class="mb-btn gold small" href="https://discord.gg/ZThG7g8bFN"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21">Join the Discord</a></p>
+        <div class="mb-panel mb-keep-installed">
+          <h3>Installed? Please stay in the test.</h3>
+          <p>Please don't uninstall after your first run. Keep Monster Bound installed, stay opted in and play when you can until we announce that the test is finished. Your feedback helps us prepare for launch. We'll post in the testers group and on Discord when you're free to leave.</p>
+        </div>
+        <div class="mb-test-help" id="test-help">
+          <h3>Can't install yet?</h3>
+          <details class="mb-panel" open>
+            <summary>I've joined the group, but the app isn't available</summary>
+            <p>This can happen while Google Play catches up with your group membership. Some people get access immediately; others need to wait. Stay in the group, wait and reopen the testing link later. There is no need to leave and join the group again.</p>
+          </details>
+          <details class="mb-panel">
+            <summary>I have more than one Google account</summary>
+            <p>Check the account shown in the testers group, the browser testing page and the Play Store on your phone. All three need to use the same Google account. Switch to the account you joined with, then reopen the testing page.</p>
+          </details>
+          <details class="mb-panel">
+            <summary>I'm opted in, but Play still won't let me install</summary>
+            <p>Check that the Play Store is using the account you opted in with. If it is, wait and try the download link on the testing page again later. Access can take time to update after joining or opting in.</p>
+          </details>
+          <details class="mb-panel">
+            <summary>I still need help</summary>
+            <p>Ask on <a href="https://discord.gg/ZThG7g8bFN" target="_blank" rel="noopener">Discord</a> or email <a href="mailto:ericdekock@gmail.com">ericdekock@gmail.com</a>. Tell us which step you're on, your phone model and the exact error. Don't post your password or account details.</p>
+          </details>
+        </div>
+        <p class="mb-feedback"><strong>Found a bug or have an idea?</strong> Post it on the <a href="https://discord.gg/ZThG7g8bFN" target="_blank" rel="noopener">Monster Bound Discord</a>, use "Send feedback" on Monster Bound's Play Store page, or email <a href="mailto:ericdekock@gmail.com">ericdekock@gmail.com</a>. Every note is read.</p>
+        <p class="mb-discord-action"><a class="mb-btn gold small" href="https://discord.gg/ZThG7g8bFN" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21">Join the Discord</a></p>
 
         <p class="mb-credit">Monster Bound is inspired by <em>Scoundrel</em>, a solo card game by Zach Gage and Kurt Bieg. Music by Darren Curtis and AlkaKrab. Table photographs by Jenelle van Heerden, Rob Tuytel and Dimitrios Savva (Poly Haven), Lennart Demes (ambientCG), Brady Erickson (Texturelabs), Karolina Grabowska (Kaboompics) and Everytexture. Fonts: Cinzel Decorative and Noto Serif (SIL Open Font License). <a href="privacy/">Privacy policy</a>.</p>
         <p class="mb-credit mb-disclaimer" id="no-ai">No AI-generated art or music. The court figures are Byron Knoll's public-domain designs, the tables are real photographs and the music is by human composers.</p>
@@ -338,9 +383,29 @@
   <footer class="mb-footer">
     <div class="wrap">
       <span>© 2026 Pixel Gambit</span>
+      <a href="#next">News and artwork</a>
       <a href="../">All apps and games</a>
     </div>
   </footer>
-  <script src="mb.js?v=2" defer></script>
+  <aside class="mb-mobile-join" aria-label="Join the Android test" hidden>
+    <div><strong>Monster Bound</strong><span>Free on Android</span></div>
+    <a class="mb-btn gold small" href="#join">Join the test</a>
+  </aside>
+  <dialog class="mb-lightbox" aria-labelledby="viewer-title">
+    <div class="mb-viewer-header">
+      <h2 id="viewer-title">Monster Bound screenshots</h2>
+      <span id="viewer-count" role="status" aria-live="polite"></span>
+      <button class="mb-viewer-close" type="button" aria-label="Close screenshot viewer" autofocus>Close &#215;</button>
+    </div>
+    <picture class="mb-viewer-picture"><source id="viewer-source" type="image/webp"><img id="viewer-image" alt="" width="1600" height="900"></picture>
+    <div class="mb-viewer-footer">
+      <button class="mb-viewer-prev" type="button" aria-label="Previous screenshot">&#8592;</button>
+      <p id="viewer-caption"></p>
+      <button class="mb-viewer-next" type="button" aria-label="Next screenshot">&#8594;</button>
+    </div>
+    <p class="mb-viewer-help">Swipe or use the arrows to browse. Press Escape or Close to return.</p>
+  </dialog>
+  <script src="mb.js?v=3" defer></script>
+  <script src="enhancements.js?v=1" defer></script>
 </body>
 </html>
