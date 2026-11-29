@@ -227,7 +227,7 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
 @media (prefers-reduced-motion: no-preference) {
   html:has(body.mb) { scroll-behavior: smooth; }
   .mb-reveal-pending { opacity: 1; transform: none; }
-  .mb-reveal-visible { animation: mb-reveal 2400ms cubic-bezier(.37, 0, .63, 1) var(--mb-reveal-delay, 0ms) both; }
+  .mb-reveal-visible { animation: mb-reveal 1600ms cubic-bezier(.37, 0, .63, 1) var(--mb-reveal-delay, 0ms) both; }
 }
 @media (max-width: 1000px) {
   .mb-header nav { gap: 16px; }

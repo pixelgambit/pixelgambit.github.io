@@ -30,7 +30,7 @@
       if (element.getBoundingClientRect().top < window.innerHeight) continue;
       const siblings = Array.from(element.parentElement.children);
       const isGroup = element.parentElement.matches('.mb-facts, .mb-cards, .mb-gallery, .mb-features, .mb-steps, .mb-faq, .mb-updates');
-      element.style.setProperty('--mb-reveal-delay', `${isGroup ? (siblings.indexOf(element) % 4) * 140 : 0}ms`);
+      element.style.setProperty('--mb-reveal-delay', `${isGroup ? (siblings.indexOf(element) % 4) * 100 : 0}ms`);
       observer.observe(element);
       pending.add(element);
       element.classList.add('mb-reveal-pending');
