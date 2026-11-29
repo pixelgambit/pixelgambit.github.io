@@ -213,6 +213,10 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
 .mb-social-icon[src$="youtube.png"] { width: 40px; }
 .mb-btn .mb-social-icon { margin-right: 12px; }
 .mb-discord-action { display: flex; justify-content: center; margin: 24px 0 0; }
+.mb-footer .wrap { align-items: center; }
+.mb-footer-social { display: flex; gap: 22px; }
+.mb-footer-social a.mb-social { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; }
+.mb-footer a:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
 .mb-header a:focus-visible, .mb-btn:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
 
 /* Content stays visible to non-interactive readers. Entrance motion runs only when observed. */
