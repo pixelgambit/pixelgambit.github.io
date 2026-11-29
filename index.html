@@ -22,7 +22,13 @@
   <meta name="twitter:image:alt" content="Monster Bound, a Pixel Gambit game for Android">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" type="image/png" href="assets/monster-bound/favicon-192.png" sizes="192x192">
+  <meta name="theme-color" content="#120d09">
+  <link rel="preload" href="assets/monster-bound/walnut.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="assets/monster-bound/fonts/CinzelDecorative-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/monster-bound/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/monster-bound/fonts/NotoSerif-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="monster-bound/mb.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,45 +67,63 @@
 }
   </script>
 </head>
-<body>
-  <header class="site">
+<body class="mb">
+  <header class="mb-header">
     <div class="wrap">
-      <a class="brand" href="./"><span class="brand-mark">PG</span>Pixel Gambit</a>
+      <a class="mb-brand" href="./"><span class="pg-mark" aria-hidden="true">PG</span>Pixel Gambit</a>
+      <nav aria-label="Pixel Gambit on YouTube and Discord">
+        <a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
+        <a class="mb-social" href="https://discord.gg/ZThG7g8bFN" aria-label="Monster Bound on Discord (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="assets/social/discord.svg" alt="" width="28" height="21"><span>Discord</span></a>
+      </nav>
     </div>
   </header>
 
   <main>
-    <div class="wrap">
-      <h1>Pixel Gambit</h1>
-      <p class="lede">Independent Android games and small, focused apps, built carefully. Before each one is released, it needs real people to try it. If you'd like an early look, join the test below.</p>
-
-      <h2>Looking for testers</h2>
-      <div class="apps">
-        <a class="card app-card" href="fastline/">
-          <img src="assets/fastline/icon.png" alt="Fastline icon" width="72" height="72">
-          <div>
-            <h3>Fastline</h3>
-            <p>A calm, private fasting tracker. Your fasts never leave your phone.</p>
-            <div class="tags"><span class="tag">Android</span><span class="tag">Testers wanted</span></div>
-          </div>
-        </a>
-        <a class="card app-card" href="monster-bound/">
-          <img src="assets/monster-bound/icon.png" alt="Monster Bound icon" width="72" height="72">
-          <div>
-            <h3>Monster Bound</h3>
-            <p>A free, offline roguelike card game for Android. Fight through a 44-card dungeon, bind weapons and ration your potions.</p>
-            <div class="tags"><span class="tag">Android</span><span class="tag">Card game</span><span class="tag">Testers wanted</span></div>
-          </div>
-        </a>
+    <section class="mb-hero mb-hero-short pg-hero">
+      <div class="wrap">
+        <span class="mb-eyebrow">Indie Android games and apps</span>
+        <h1 class="mb-title">Pixel Gambit</h1>
+        <p class="pg-lede">Independent Android games and small, focused apps, built carefully. Before each one is released, it needs real people to try it. If you'd like an early look, join the test below.</p>
       </div>
-    </div>
+    </section>
+
+    <section class="mb-section pg-section" aria-labelledby="testers-title">
+      <div class="wrap">
+        <span class="mb-kicker" aria-hidden="true">&#9824;&#xFE0E; <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> &#9827;&#xFE0E;</span>
+        <h2 id="testers-title">Looking for testers</h2>
+        <div class="pg-apps">
+          <a class="mb-panel pg-app" href="monster-bound/">
+            <img src="assets/monster-bound/icon.png" alt="Monster Bound icon" width="72" height="72">
+            <div>
+              <h3>Monster Bound</h3>
+              <p>A free, offline roguelike card game for Android. Fight through a 44-card dungeon, bind weapons and ration your potions.</p>
+              <div class="pg-tags"><span class="pg-tag">Android</span><span class="pg-tag">Card game</span><span class="pg-tag">Testers wanted</span></div>
+            </div>
+          </a>
+          <a class="mb-panel pg-app" href="fastline/">
+            <img src="assets/fastline/icon.png" alt="Fastline icon" width="72" height="72">
+            <div>
+              <h3>Fastline</h3>
+              <p>A calm, private fasting tracker. Your fasts never leave your phone.</p>
+              <div class="pg-tags"><span class="pg-tag">Android</span><span class="pg-tag">Testers wanted</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site">
+  <footer class="mb-footer">
     <div class="wrap">
-      <span>© 2026 Pixel Gambit</span>
+      <span>&copy; 2026 Pixel Gambit</span>
+      <nav class="mb-footer-social" aria-label="Pixel Gambit on YouTube and Discord">
+        <a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
+        <a class="mb-social" href="https://discord.gg/ZThG7g8bFN" aria-label="Monster Bound on Discord (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="assets/social/discord.svg" alt="" width="28" height="21"><span>Discord</span></a>
+      </nav>
+      <a href="monster-bound/privacy/">Monster Bound privacy policy</a>
       <a href="fastline/privacy/">Fastline privacy policy</a>
     </div>
   </footer>
+  <script src="monster-bound/mb.js?v=5" defer></script>
 </body>
 </html>

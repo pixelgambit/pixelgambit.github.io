@@ -9,32 +9,38 @@
   <meta property="og:description" content="A private intermittent fasting timer for Android that shows what your body is likely doing, hour by hour.">
   <meta property="og:image" content="https://pixelgambit.github.io/assets/fastline/icon.png">
   <link rel="icon" href="../assets/fastline/icon.png">
+  <meta name="theme-color" content="#120d09">
+  <link rel="preload" href="../assets/monster-bound/walnut.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="../assets/monster-bound/fonts/CinzelDecorative-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../monster-bound/mb.css?v=24">
 </head>
-<body>
-  <header class="site">
+<body class="mb fl">
+  <header class="mb-header">
     <div class="wrap">
-      <a class="brand" href="../"><span class="brand-mark">PG</span>Pixel Gambit</a>
-      <nav><a href="../">Apps</a><a href="#join">Test</a><a href="privacy/">Privacy</a></nav>
+      <a class="mb-brand" href="../"><span class="pg-mark" aria-hidden="true">PG</span>Pixel Gambit</a>
+      <nav aria-label="Main navigation"><a href="#join">Test</a><a href="privacy/">Privacy</a></nav>
     </div>
   </header>
 
   <main>
-    <div class="wrap">
-      <div class="app-hero">
-        <img src="../assets/fastline/icon.png" alt="Fastline icon">
-        <div>
-          <h1>Fastline</h1>
-          <div class="tags"><span class="tag">Android</span><span class="tag">Free</span><span class="tag">Testers wanted</span></div>
+    <section class="mb-hero mb-hero-short fl-hero">
+      <div class="wrap">
+        <img class="fl-icon" src="../assets/fastline/icon.png" alt="Fastline icon" width="88" height="88">
+        <h1 class="mb-title">Fastline</h1>
+        <div class="pg-tags fl-tags"><span class="pg-tag">Android</span><span class="pg-tag">Free</span><span class="pg-tag">Testers wanted</span></div>
+        <p class="pg-lede">A quiet, private timer for intermittent fasting. Press start when you finish eating, press stop when you eat again, and Fastline shows what your body is likely doing in between, with the evidence for each claim shown plainly. No account, no ads, no tracking: everything stays on your phone.</p>
+        <div class="mb-actions">
+          <a class="mb-btn gold" href="#join">Become a tester</a>
+          <a class="mb-btn" href="privacy/">Privacy policy</a>
         </div>
       </div>
-      <p class="lede">A quiet, private timer for intermittent fasting. Press start when you finish eating, press stop when you eat again, and Fastline shows what your body is likely doing in between, with the evidence for each claim shown plainly. No account, no ads, no tracking: everything stays on your phone.</p>
+    </section>
 
-      <div class="actions">
-        <a class="btn" href="#join">Become a tester</a>
-        <a class="btn secondary" href="privacy/">Privacy policy</a>
-      </div>
-
+    <section class="mb-section fl-section">
+      <div class="wrap fl-content">
       <h2>A look inside</h2>
       <div class="shots">
         <img src="../assets/fastline/timer-light.jpg" alt="The fast timer, with the stage ring and the current stage" loading="lazy">
@@ -152,12 +158,12 @@
         <li class="card">
           <strong>Join the testers group (open now)</strong>
           <p>Join the Pixel Gambit testers Google Group with the same Google account you use on your phone. If you use a different account, Google won't count you as a tester.</p>
-          <div class="actions" style="margin-top:12px"><a class="btn" id="group-link" href="https://groups.google.com/g/pixelgambit-testers">Join the group</a></div>
+          <div class="actions" style="margin-top:12px"><a class="mb-btn gold small" id="group-link" href="https://groups.google.com/g/pixelgambit-testers">Join the group</a></div>
         </li>
         <li class="card">
           <strong>Opt in on Google Play (from early December)</strong>
           <p>Once the test opens, open the testing page and tap "Become a tester". It can take a few minutes after joining the group before this works.</p>
-          <div class="actions" style="margin-top:12px"><a class="btn" href="https://play.google.com/apps/testing/com.pixelgambit.fastline">Open the testing page</a></div>
+          <div class="actions" style="margin-top:12px"><a class="mb-btn gold small" href="https://play.google.com/apps/testing/com.pixelgambit.fastline">Open the testing page</a></div>
         </li>
         <li class="card">
           <strong>Install Fastline from Play</strong>
@@ -176,13 +182,15 @@
       <div class="note">
         <p><strong>Fastline is not medical advice</strong> and is for adults only. Fasting is not right for everyone. Talk to a doctor before you start if you are pregnant or breastfeeding, have a history of disordered eating or are underweight, have diabetes or use insulin, take medication sensitive to blood sugar or electrolytes, are recovering from major surgery, have a liver, kidney or heart condition, or drink heavily. <a href="privacy/">Read the full safety notes.</a></p>
       </div>
-    </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site">
+  <footer class="mb-footer">
     <div class="wrap">
-      <span>© 2026 Pixel Gambit</span>
+      <span>&copy; 2026 Pixel Gambit</span>
       <a href="privacy/">Fastline privacy policy</a>
+      <a href="../">All apps and games</a>
     </div>
   </footer>
 </body>
