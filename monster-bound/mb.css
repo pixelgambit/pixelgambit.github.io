@@ -232,6 +232,16 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
   html:has(body.mb) { scroll-behavior: smooth; }
   .mb-reveal-pending { opacity: 1; transform: none; }
   .mb-reveal-visible { animation: mb-reveal 1600ms cubic-bezier(.37, 0, .63, 1) var(--mb-reveal-delay, 0ms) both; }
+  /* Suit rows: the four suits come in one after another, left to right. */
+  .mb-kicker.mb-reveal-visible { animation: none; }
+  .mb-kicker.mb-reveal-visible > span { display: inline-block; animation: mb-suit 700ms cubic-bezier(.22, .8, .3, 1) both; }
+  .mb-kicker.mb-reveal-visible > span:nth-child(2) { animation-delay: 160ms; }
+  .mb-kicker.mb-reveal-visible > span:nth-child(3) { animation-delay: 320ms; }
+  .mb-kicker.mb-reveal-visible > span:nth-child(4) { animation-delay: 480ms; }
+}
+@keyframes mb-suit {
+  from { opacity: 0; transform: translateX(-14px); }
+  to { opacity: 1; transform: none; }
 }
 @media (max-width: 1000px) {
   .mb-header nav { gap: 16px; }
