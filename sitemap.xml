@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pixelgambit.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://pixelgambit.github.io/monster-bound/</loc>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/title.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/room-of-four.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/card-viewer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/bound-weapon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/victory.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/run-report.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/settings.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pixelgambit.github.io/monster-bound/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://pixelgambit.github.io/fastline/</loc>
+  </url>
+  <url>
+    <loc>https://pixelgambit.github.io/fastline/privacy/</loc>
+  </url>
+</urlset>

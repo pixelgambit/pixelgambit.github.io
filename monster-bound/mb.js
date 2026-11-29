@@ -5,9 +5,9 @@
 
   const selector = [
     '.mb-hero > .wrap > *',
-    '.mb-section > .wrap > :not(.mb-facts):not(.mb-cards):not(.mb-gallery):not(.mb-features):not(.mb-steps)',
+    '.mb-section > .wrap > :not(.mb-facts):not(.mb-cards):not(.mb-gallery):not(.mb-features):not(.mb-steps):not(.mb-faq)',
     '.mb-facts > *', '.mb-cards > *', '.mb-gallery > *',
-    '.mb-features > *', '.mb-steps > *', '.mb-footer .wrap'
+    '.mb-features > *', '.mb-steps > *', '.mb-faq > *', '.mb-footer .wrap'
   ].join(', ');
   const pending = new Set();
   let observer;
@@ -23,14 +23,14 @@
       for (const entry of entries) {
         if (entry.isIntersecting) show(entry.target);
       }
-    }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px 32px 0px' });
 
     for (const element of document.querySelectorAll(selector)) {
       // Keep the initial viewport and deep-linked content immediately visible.
       if (element.getBoundingClientRect().top < window.innerHeight) continue;
       const siblings = Array.from(element.parentElement.children);
-      const isGroup = element.parentElement.matches('.mb-facts, .mb-cards, .mb-gallery, .mb-features, .mb-steps');
-      element.style.setProperty('--mb-reveal-delay', `${isGroup ? (siblings.indexOf(element) % 4) * 60 : 0}ms`);
+      const isGroup = element.parentElement.matches('.mb-facts, .mb-cards, .mb-gallery, .mb-features, .mb-steps, .mb-faq');
+      element.style.setProperty('--mb-reveal-delay', `${isGroup ? (siblings.indexOf(element) % 4) * 90 : 0}ms`);
       observer.observe(element);
       pending.add(element);
       element.classList.add('mb-reveal-pending');

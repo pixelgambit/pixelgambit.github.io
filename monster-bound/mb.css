@@ -1,8 +1,8 @@
 /* Monster Bound page: styled after the game itself (walnut table, gold title, pill buttons, suits). */
 
-@font-face { font-family: "Cinzel Decorative"; src: url("../assets/monster-bound/fonts/CinzelDecorative-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Noto Serif"; src: url("../assets/monster-bound/fonts/NotoSerif-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Noto Serif"; src: url("../assets/monster-bound/fonts/NotoSerif-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cinzel Decorative"; src: url("../assets/monster-bound/fonts/CinzelDecorative-Bold.woff2") format("woff2"), url("../assets/monster-bound/fonts/CinzelDecorative-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Serif"; src: url("../assets/monster-bound/fonts/NotoSerif-Regular.woff2") format("woff2"), url("../assets/monster-bound/fonts/NotoSerif-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Serif"; src: url("../assets/monster-bound/fonts/NotoSerif-Bold.woff2") format("woff2"), url("../assets/monster-bound/fonts/NotoSerif-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
 
 :root {
   --mb-ink: #120d09;
@@ -44,7 +44,7 @@ body.mb a:hover { color: var(--mb-gold-hi); }
   background:
     radial-gradient(ellipse at 50% 38%, rgba(18,13,9,0) 0%, rgba(18,13,9,.55) 62%, rgba(18,13,9,1) 100%),
     linear-gradient(rgba(18,13,9,.25), rgba(18,13,9,.25)),
-    url("../assets/monster-bound/walnut.jpg") center / 900px repeat;
+    image-set(url("../assets/monster-bound/walnut.webp") type("image/webp"), url("../assets/monster-bound/walnut.jpg") type("image/jpeg")) center / 900px repeat;
   padding: 120px 0 0;
   text-align: center;
   overflow: hidden;
@@ -215,15 +215,15 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
 .mb-discord-action { display: flex; justify-content: center; margin: 24px 0 0; }
 .mb-header a:focus-visible, .mb-btn:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
 
-/* JavaScript only marks offscreen items; all content is visible without it. */
+/* Content stays visible to non-interactive readers. Entrance motion runs only when observed. */
 @keyframes mb-reveal {
-  from { opacity: 0; transform: translateY(14px); }
+  from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html:has(body.mb) { scroll-behavior: smooth; }
-  .mb-reveal-pending { opacity: 0; transform: translateY(14px); }
-  .mb-reveal-visible { animation: mb-reveal 650ms cubic-bezier(.22, 1, .36, 1) var(--mb-reveal-delay, 0ms) both; }
+  .mb-reveal-pending { opacity: 1; transform: none; }
+  .mb-reveal-visible { animation: mb-reveal 1000ms cubic-bezier(.16, 1, .3, 1) var(--mb-reveal-delay, 0ms) both; }
 }
 @media (max-width: 1000px) {
   .mb-header nav { gap: 16px; }
@@ -249,3 +249,9 @@ body.mb .mb-policy h2:first-of-type { margin-top: 8px; }
 @media print {
   .mb-reveal-pending, .mb-reveal-visible { opacity: 1; transform: none; animation: none; }
 }
+
+/* Native disclosure keeps answers in the HTML and works without JavaScript. */
+.mb-faq { display: grid; gap: 14px; max-width: 760px; margin: 0 auto; }
+.mb-faq summary { cursor: pointer; color: var(--mb-gold-hi); font-weight: 700; }
+.mb-faq summary:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
+.mb-faq p { margin: 14px 0 0; color: var(--mb-muted); }
