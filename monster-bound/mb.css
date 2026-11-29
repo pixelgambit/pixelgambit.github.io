@@ -3,6 +3,10 @@
 @font-face { font-family: "Cinzel Decorative"; src: url("../assets/monster-bound/fonts/CinzelDecorative-Bold.woff2") format("woff2"), url("../assets/monster-bound/fonts/CinzelDecorative-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Noto Serif"; src: url("../assets/monster-bound/fonts/NotoSerif-Regular.woff2") format("woff2"), url("../assets/monster-bound/fonts/NotoSerif-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Noto Serif"; src: url("../assets/monster-bound/fonts/NotoSerif-Bold.woff2") format("woff2"), url("../assets/monster-bound/fonts/NotoSerif-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+/* Stand-ins drawn from Georgia while the real fonts load, scaled to take the same space, so text doesn't jump when they swap in (measured 2026-11-29). Where Georgia is missing (Android) the stack falls to the system serif, which is Noto Serif there. */
+@font-face { font-family: "Noto Serif Fallback"; src: local("Georgia"); font-weight: 400; size-adjust: 107.7%; ascent-override: 86.1%; descent-override: 22.7%; line-gap-override: 0%; }
+@font-face { font-family: "Noto Serif Fallback"; src: local("Georgia Bold"), local("Georgia-Bold"); font-weight: 700; size-adjust: 93%; ascent-override: 99.8%; descent-override: 26.2%; line-gap-override: 0%; }
+@font-face { font-family: "Cinzel Fallback"; src: local("Georgia Bold"), local("Georgia-Bold"); font-weight: 700; size-adjust: 120%; ascent-override: 81.3%; descent-override: 31%; line-gap-override: 0%; }
 
 :root {
   --mb-ink: #120d09;
@@ -22,7 +26,7 @@
 body.mb {
   background: var(--mb-ink);
   color: var(--mb-cream);
-  font: 17px/1.65 "Noto Serif", Georgia, serif;
+  font: 17px/1.65 "Noto Serif", "Noto Serif Fallback", serif;
 }
 body.mb a { color: var(--mb-gold); }
 body.mb a:hover { color: var(--mb-gold-hi); }
@@ -53,7 +57,7 @@ body.mb a:hover { color: var(--mb-gold-hi); }
 .mb-hero .wrap { position: relative; z-index: 1; }
 
 .mb-title {
-  font-family: "Cinzel Decorative", "Noto Serif", serif;
+  font-family: "Cinzel Decorative", "Cinzel Fallback", "Noto Serif", serif;
   font-weight: 700;
   font-size: clamp(2.6rem, 9vw, 5.4rem);
   line-height: 1.05;
@@ -106,7 +110,7 @@ body.mb a:hover { color: var(--mb-gold-hi); }
 .mb-kicker .r { color: var(--mb-red); }
 body.mb img { height: auto; }
 body.mb h2 {
-  font-family: "Noto Serif", Georgia, serif;
+  font-family: "Noto Serif", "Noto Serif Fallback", serif;
   font-size: clamp(1.35rem, 3.4vw, 1.8rem); font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
   text-align: center; color: var(--mb-gold-hi); margin: 0 0 14px;
 }
@@ -134,7 +138,7 @@ body.mb h2 {
 .mb-card .corner.br { top: auto; left: auto; bottom: 12px; right: 14px; transform: rotate(180deg); }
 .mb-card .pip { font-size: 3rem; line-height: 1; }
 .mb-card .red { color: var(--mb-red); }
-.mb-card h3 { font-family: "Noto Serif", serif; margin: 10px 0 2px; font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; }
+.mb-card h3 { font-family: "Noto Serif", "Noto Serif Fallback", serif; margin: 10px 0 2px; font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; }
 .mb-card .suits { font-size: .82rem; color: #6d5a45; letter-spacing: .08em; text-transform: uppercase; }
 .mb-card p { margin: 12px 0 0; font-size: .95rem; color: #3a2d20; }
 .mb-rule-note { max-width: 44em; margin: 30px auto 0; text-align: center; color: var(--mb-muted); }
@@ -165,7 +169,7 @@ body.mb h2 {
 .mb-steps li::before {
   content: counter(step); position: absolute; left: 22px; top: 22px;
   width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
-  font-family: "Cinzel Decorative", serif; font-weight: 700; color: #2b1b0b;
+  font-family: "Cinzel Decorative", "Cinzel Fallback", serif; font-weight: 700; color: #2b1b0b;
   background: linear-gradient(180deg, #f8e3a6, #c89a45);
 }
 .mb-steps strong { display: block; color: var(--mb-gold-hi); font-size: 1.05rem; }
@@ -175,7 +179,7 @@ body.mb h2 {
 
 /* Privacy policy page: a short hero, then the policy on a panel */
 .mb-hero.mb-hero-short { padding: 110px 0 56px; }
-.mb-hero-short .mb-eyebrow { display: block; font-family: "Cinzel Decorative", "Noto Serif", serif; font-weight: 700; font-size: 1.05rem; letter-spacing: .06em; color: var(--mb-gold); margin-bottom: 6px; }
+.mb-hero-short .mb-eyebrow { display: block; font-family: "Cinzel Decorative", "Cinzel Fallback", "Noto Serif", serif; font-weight: 700; font-size: 1.05rem; letter-spacing: .06em; color: var(--mb-gold); margin-bottom: 6px; }
 .mb-hero-short .mb-title { font-size: clamp(2.1rem, 6vw, 3.4rem); }
 .mb-policy { max-width: 46em; margin: 0 auto; padding: 34px 38px; }
 .mb-policy .mb-updated { color: var(--mb-muted); font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 18px; }
@@ -341,7 +345,7 @@ body:has(.mb-lightbox[open]) .mb-mobile-join { visibility: hidden; }
 
 /* Show a local preview until the visitor chooses to load the video player. */
 .mb-trailer-preview > picture, .mb-trailer-preview > picture img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.mb-play-trailer, .mb-trailer-fallback { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 10px; justify-content: center; min-height: 52px; padding: 12px 22px; white-space: nowrap; border: 1px solid var(--mb-gold); border-radius: 999px; background: rgba(18, 13, 9, .95); color: var(--mb-gold-hi); font: 700 .9rem "Noto Serif", Georgia, serif; text-decoration: none; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,.6); }
+.mb-play-trailer, .mb-trailer-fallback { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 10px; justify-content: center; min-height: 52px; padding: 12px 22px; white-space: nowrap; border: 1px solid var(--mb-gold); border-radius: 999px; background: rgba(18, 13, 9, .95); color: var(--mb-gold-hi); font: 700 .9rem "Noto Serif", "Noto Serif Fallback", serif; text-decoration: none; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,.6); }
 .mb-play-trailer[hidden], .mb-trailer-fallback[hidden] { display: none; }
 .mb-play-trailer img { width: 40px; flex: none; }
 .mb-play-trailer:focus-visible, .mb-trailer-fallback:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
