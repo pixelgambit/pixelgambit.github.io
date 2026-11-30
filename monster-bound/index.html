@@ -26,12 +26,12 @@
   <meta property="og:image:type" content="image/jpeg">
   <link rel="icon" href="../assets/monster-bound/favicon.ico" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" type="image/png" href="../assets/monster-bound/favicon-192.png" sizes="192x192">
-  <link rel="preload" href="../assets/monster-bound/walnut.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="../assets/monster-bound/banner.webp" as="image" type="image/webp" imagesrcset="../assets/monster-bound/banner-1000.webp 1000w, ../assets/monster-bound/banner.webp 2000w" imagesizes="(max-width: 600px) 667px, (min-width: 2000px) 2000px, 100vw" fetchpriority="high">
   <link rel="preload" href="../assets/monster-bound/fonts/CinzelDecorative-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="mb.css?v=28">
+  <link rel="stylesheet" href="mb.css?v=29">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -174,9 +174,15 @@
   </header>
 
   <main>
-    <section class="mb-hero">
+    <section class="mb-hero mb-hero-banner">
+      <h1 class="mb-banner-heading">
+        <span class="mb-sr-only">Monster Bound</span>
+        <picture>
+          <source type="image/webp" srcset="../assets/monster-bound/banner-1000.webp 1000w, ../assets/monster-bound/banner.webp 2000w" sizes="(max-width: 600px) 667px, (min-width: 2000px) 2000px, 100vw">
+          <img src="../assets/monster-bound/banner.jpg" alt="" width="2000" height="600" fetchpriority="high" decoding="async">
+        </picture>
+      </h1>
       <div class="wrap">
-        <h1 class="mb-title">Monster Bound</h1>
         <p class="mb-tagline">A free, offline roguelike card game for Android. Crawl through a 44-card dungeon: fight monsters, bind weapons and ration your potions, one room at a time.</p>
         <div class="mb-badges"><span>Android</span><span>Free</span><span>No ads</span><span class="live">Testers wanted</span></div>
         <div class="mb-actions">
@@ -184,7 +190,6 @@
           <a class="mb-btn" href="#how">How to play</a>
         </div>
         <div class="mb-gameplay-intro">
-          <p class="mb-gameplay-hook">One deck. Twenty health. Every choice matters.</p>
           <p>Deal four cards. Decide what to fight, what to keep and when to escape. See the game in action in the trailer.</p>
         </div>
         <div class="mb-shot mb-video mb-trailer-preview" id="trailer">

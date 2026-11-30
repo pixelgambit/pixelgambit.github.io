@@ -1,0 +1,21 @@
+# Monster Bound website and YouTube banner
+
+Created 2026-11-30 by adapting the user's selected Reddit profile banner.
+
+- Website: the same composition, with responsive WebP sizes, JPG fallback and a central mobile crop.
+- YouTube: a 2560x1440 PNG with title and supporting text inside the central mobile-safe area; 3,149,766 bytes, below the 6 MB upload ceiling. The upload file remains in the local art output folder, not in the game build.
+- Existing official Monster Bound title uses Cinzel Decorative Bold by Natanael Gama, SIL OFL 1.1.
+- Classic Queen/King court artwork is based on Byron Knoll's public-domain playing cards. Card backs are from the game's existing Classic deck.
+- Wood is the existing photographed Smoked Walnut Veneer by Jenelle van Heerden (Poly Haven), CC0 1.0.
+- Supporting text uses the existing Noto Serif Bold, SIL OFL 1.1.
+- Card stocks, standard suit geometry, shadows and layout are conventional drawing/compositing operations. No image-generation model, AI illustration or generative fill was used.
+
+Source banner PNG SHA-256: 9641c8377765a6a1364e3b52ca0b886acc3a0c3bc25c326047ed93390882c3e9.
+
+Detailed source records and reproducible PowerShell renderers are in the local art_outputs/monster-bound-reddit-profile-2026-11-30 folder. Original game provenance is recorded in branding/manifest.json, card_themes/classic/README.md, assets/fonts/cinzel_decorative/SOURCES.md and table_top_themes/real_surfaces/SOURCES.md in godot-monster-bound.
+
+## Website output SHA-256
+
+- banner.jpg: 5e109d3cac38d839275f42ef2643e27e8665ba429a7a8e41083cf84781ccb73c
+- banner.webp: 50758c32f559c77dcccfef5dee51f1090b215b6786bc510ee85f3725a4f106b5
+- banner-1000.webp: 0ce83fcbf1488b13be61dafce27bbc0fe60b4ccef75ea6f077c45cd6ce3839c7

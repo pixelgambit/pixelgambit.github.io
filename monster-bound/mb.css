@@ -416,3 +416,17 @@ body.mb.fl table.controls th { color: var(--mb-gold); letter-spacing: .06em; }
 body.mb.fl ol.steps .mb-btn { width: auto; }
 .mb-policy ul { margin: 0 0 12px; padding-left: 22px; color: var(--mb-cream); }
 .mb-policy li { margin: 4px 0; }
+
+/* Shared social banner, with a central crop that keeps its title legible on phones. */
+.mb-hero.mb-hero-banner { padding-top: 64px; }
+.mb-banner-heading { display: block; max-width: 2000px; margin: 0 auto; font-size: 0; line-height: 0; }
+.mb-banner-heading picture, .mb-banner-heading img { display: block; width: 100%; }
+body.mb .mb-banner-heading img { height: auto; }
+.mb-hero-banner .mb-tagline { margin-top: 24px; }
+.mb-hero-banner .mb-gameplay-intro p { margin: 0; color: var(--mb-muted); font-size: .95rem; }
+@media (max-width: 600px) {
+  body.mb .mb-banner-heading img { height: 200px; object-fit: cover; object-position: center; }
+}
+@media (max-width: 480px) {
+  .mb-hero.mb-hero-banner { padding-top: 106px; }
+}

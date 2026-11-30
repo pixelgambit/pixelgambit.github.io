@@ -29,3 +29,5 @@ Plain HTML and CSS, no build step.
 - YouTube and Discord links open new tabs with rel=noopener. The embedded trailer loads only after the visitor presses Play.
 
 - Signup return controls copy the canonical production #join URL. Keep the readonly manual-copy fallback and desktop QR payload in sync if this route changes. The QR is a local SVG; see assets/monster-bound/OPTIMIZATION.md for generation and verification details.
+
+- The shared social banner is the main Monster Bound hero. Keep its accessible H1, responsive preload/source sizes and phone crop aligned when replacing it. Banner source credits/hashes are in assets/monster-bound/banner-SOURCES.md. YouTube uses a separate 2560x1440 canvas with centered safe-area text.
