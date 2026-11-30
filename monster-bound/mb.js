@@ -3,11 +3,14 @@
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   if (motion.matches || !('IntersectionObserver' in window)) return;
 
+  // Groups whose items come in one after another, left to right.
+  const GROUPS = ['.mb-facts', '.mb-cards', '.mb-gallery', '.mb-features', '.mb-steps', '.mb-faq', '.mb-updates', '.pg-apps', '.facts'];
+  const GROUP_STEP = 220; // ms between neighbouring items
   const selector = [
     '.mb-hero > .wrap > *',
-    '.mb-section > .wrap > :not(.mb-facts):not(.mb-cards):not(.mb-gallery):not(.mb-features):not(.mb-steps):not(.mb-faq):not(.mb-updates)',
-    '.mb-facts > *', '.mb-cards > *', '.mb-gallery > *',
-    '.mb-features > *', '.mb-steps > *', '.mb-faq > *', '.mb-updates > *', '.mb-footer .wrap'
+    '.mb-section > .wrap > ' + GROUPS.map(g => `:not(${g})`).join(''),
+    ...GROUPS.map(g => `${g} > *`),
+    '.mb-footer .wrap'
   ].join(', ');
   const pending = new Set();
   let observer;
@@ -36,22 +39,27 @@
       return -1;
     };
 
+    const hasMedia = element => element.matches('img, picture, video, iframe, .mb-shot') || !!element.querySelector('img, picture, video, iframe');
+
     for (const element of document.querySelectorAll(selector)) {
       const step = headingStep(element);
       const inHero = element.parentElement.parentElement.matches('.mb-hero');
-      // Content already on screen stays visible, except that its headings (and the
-      // text parts of a hero, but never its images) still play their entrance.
+      const isGroup = element.parentElement.matches(GROUPS.join(', '));
+      const groupDelay = isGroup ? (Array.from(element.parentElement.children).indexOf(element) % 4) * GROUP_STEP : 0;
+      // Content already on screen stays visible, except that its headings, the text
+      // parts of a hero and text-only group cards still play their entrance. Images
+      // never wait to appear.
       if (element.getBoundingClientRect().top < window.innerHeight) {
-        const heroText = inHero && !element.matches('img, picture, video, iframe, .mb-shot') && !element.querySelector('img, picture, video, iframe');
-        if (step >= 0 || heroText) {
-          element.style.setProperty('--mb-reveal-delay', `${step >= 0 ? step : AFTER}ms`);
+        if (step >= 0) {
+          element.style.setProperty('--mb-reveal-delay', `${step}ms`);
+          element.classList.add('mb-reveal-visible');
+        } else if ((inHero && !hasMedia(element)) || (isGroup && !element.parentElement.matches('.mb-gallery'))) {
+          element.style.setProperty('--mb-reveal-delay', `${AFTER + groupDelay}ms`);
           element.classList.add('mb-reveal-visible');
         }
         continue;
       }
-      const siblings = Array.from(element.parentElement.children);
-      const isGroup = element.parentElement.matches('.mb-facts, .mb-cards, .mb-gallery, .mb-features, .mb-steps, .mb-faq, .mb-updates');
-      const delay = step >= 0 ? step : isGroup ? (siblings.indexOf(element) % 4) * 100 : 0;
+      const delay = step >= 0 ? step : groupDelay;
       element.style.setProperty('--mb-reveal-delay', `${delay}ms`);
       observer.observe(element);
       pending.add(element);
