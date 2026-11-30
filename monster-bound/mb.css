@@ -478,3 +478,25 @@ body:has(.mb-lightbox[open]) .mb-back-top { visibility: hidden; }
   .mb-back-top { right: 12px; }
 }
 @media print { .mb-back-top { display: none; } .mb-header { position: static; } }
+
+/* Phones: the header is one slim line (PG box, page links, social icons), and
+   small links get comfortable tap areas (2026-11-30). */
+.mb-brand { min-height: 44px; }
+.mb-footer .wrap a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 600px) {
+  .mb-header .wrap, .mb-header-expanded .wrap { flex-wrap: nowrap; justify-content: space-between; gap: 10px; padding-top: 4px; padding-bottom: 4px; min-height: 52px; }
+  .mb-brand { min-width: 44px; justify-content: center; }
+  .mb-header nav, .mb-header-expanded nav { width: auto; flex: 0 1 auto; flex-wrap: nowrap; justify-content: flex-end; gap: 12px; }
+  .mb-header nav a, .mb-header-expanded nav a { display: flex; align-items: center; min-height: 44px; font-size: .7rem; letter-spacing: .05em; margin-right: 0; }
+  .mb-nav-pages { gap: 12px; }
+  .mb-nav-socials { gap: 0; }
+  .mb-header nav a.mb-social, .mb-header-expanded nav a.mb-social { min-width: 38px; justify-content: center; }
+  .mb-header nav a.hide-xs { display: none; }
+}
+@media (max-width: 360px) {
+  .mb-brand { min-width: 0; }
+  .mb-header nav, .mb-header-expanded nav, .mb-nav-pages { gap: 8px; }
+  .mb-header nav a, .mb-header-expanded nav a { font-size: .64rem; letter-spacing: .02em; }
+  .mb-header nav a.mb-social, .mb-header-expanded nav a.mb-social { min-width: 30px; }
+  .mb-header .mb-social-icon { max-width: 26px; height: auto; }
+}
