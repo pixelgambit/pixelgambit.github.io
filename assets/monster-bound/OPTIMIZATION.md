@@ -27,3 +27,7 @@ Encoded with FFmpeg libwebp, quality 86. Gallery images have a full-size WebP an
 signup-qr.svg is a functional QR code, generated locally on 2026-11-29 with qrcode 1.5.4 (https://github.com/soldair/node-qrcode). Encodes exactly: https://pixelgambit.github.io/monster-bound/#join . Error correction Q, four-module white quiet zone, black modules on white, 180px square. It returns to the complete signup instructions rather than skipping group membership and opt-in. No remote QR service, tracker or runtime QR package is used. No artwork was generated. SHA-256: 4d3ff8b52da0fcb7ed63087e81f4f6508c22a91f1b37484c1d58f647fdb23f3a.
 
 An independent jsQR 1.4.0 decoder read the same payload from a PNG encoded with the identical options. QR generation/decoding packages are temporary tooling outside this repository.
+
+## Header icon
+
+icon-header.png (80x80, shown at 40px in the Monster Bound pages' header) is a tighter crop of icon.png (SHA-256 bdc953e9415ad44e2fe6cc8998b9dbe90759163d93455fe053a8cfa49222546c) so the MB letters match the size of the PG letters beside it: the central 186x186 square (the letters span 134px of the 256px icon), masked to a circle at 4x size, then scaled down with FFmpeg (Lanczos). Made 2026-11-30; no other change to the lettering. SHA-256: 26ddb63cddc22cb5ebfdf131829e549ef78a2ead2f9f5db94f9f388d51cfd81d.
