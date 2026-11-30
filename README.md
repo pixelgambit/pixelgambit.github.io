@@ -31,3 +31,9 @@ Plain HTML and CSS, no build step.
 - Signup return controls copy the canonical production #join URL. Keep the readonly manual-copy fallback and desktop QR payload in sync if this route changes. The QR is a local SVG; see assets/monster-bound/OPTIMIZATION.md for generation and verification details.
 
 - The shared social banner is the main Monster Bound hero. Keep its accessible H1, responsive preload/source sizes and phone crop aligned when replacing it. Banner source credits/hashes are in assets/monster-bound/banner-SOURCES.md. YouTube uses a separate 2560x1440 canvas with centered safe-area text.
+
+### Artwork gallery and footer links
+
+- Monster Bound's artwork gallery lives at monster-bound/gallery/index.html. It collects every approved WIP artwork currently published in the news section, with Roger Hutton's credit and full-size viewing. Add approved future artwork to both locations and the gallery ImageObject metadata/sitemap; record provenance in assets/monster-bound/wip/SOURCES.md.
+- Header links include the gallery and Eric's Reddit profile on the homepage and Monster Bound pages. Shared sticky navigation measures its height for anchor clearance. The Top button jumps immediately to the page's H1.
+- The main game page and gallery footer link the official Google Play badge to https://groups.google.com/g/pixelgambit-testers as requested. Visitors must join the group before opting in. Donations use the existing in-game PayPal destination https://paypal.me/ericdekock1982 .

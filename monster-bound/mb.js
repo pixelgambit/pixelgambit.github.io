@@ -1,10 +1,41 @@
+/* Keep anchor destinations below the sticky header, including wrapped phone layouts. */
+(() => {
+  const header = document.querySelector('.mb-header');
+  if (!header) return;
+  const measure = () => document.documentElement.style.setProperty('--mb-header-offset', Math.ceil(header.getBoundingClientRect().height + 16) + 'px');
+  measure();
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(header);
+  else window.addEventListener('resize', measure, {passive: true});
+})();
+
+/* An immediate return to the top. Independent of the optional entrance animations. */
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+  const marker = document.createElement('span');
+  marker.className = 'mb-scroll-marker';
+  marker.setAttribute('aria-hidden', 'true');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'mb-back-top';
+  button.textContent = 'Top';
+  button.setAttribute('aria-label', 'Back to top');
+  button.hidden = true;
+  document.body.append(marker, button);
+  new IntersectionObserver(entries => { button.hidden = entries[0].boundingClientRect.bottom >= 0; }).observe(marker);
+  button.addEventListener('click', () => {
+    const heading = document.querySelector('h1');
+    if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus({preventScroll: true}); }
+    window.scrollTo({top: 0, left: 0, behavior: 'instant'});
+  });
+})();
+
 /* Gentle, once-only scroll reveals. No dependencies or scroll-event handlers. */
 (() => {
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   if (motion.matches || !('IntersectionObserver' in window)) return;
 
   // Groups whose items come in one after another, left to right.
-  const GROUPS = ['.mb-facts', '.mb-cards', '.mb-gallery', '.mb-features', '.mb-steps', '.mb-faq', '.mb-updates', '.pg-apps', '.facts'];
+  const GROUPS = ['.mb-facts', '.mb-cards', '.mb-gallery', '.mb-art-grid', '.mb-features', '.mb-steps', '.mb-faq', '.mb-updates', '.pg-apps', '.facts'];
   const GROUP_STEP = 220; // ms between neighbouring items
   const selector = [
     '.mb-hero > .wrap > *',
@@ -53,7 +84,7 @@
         if (step >= 0) {
           element.style.setProperty('--mb-reveal-delay', `${step}ms`);
           element.classList.add('mb-reveal-visible');
-        } else if ((inHero && !hasMedia(element)) || (isGroup && !element.parentElement.matches('.mb-gallery'))) {
+        } else if ((inHero && !hasMedia(element)) || (isGroup && !element.parentElement.matches('.mb-gallery, .mb-art-grid'))) {
           element.style.setProperty('--mb-reveal-delay', `${AFTER + groupDelay}ms`);
           element.classList.add('mb-reveal-visible');
         }

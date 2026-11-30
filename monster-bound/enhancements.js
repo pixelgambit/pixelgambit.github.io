@@ -37,7 +37,9 @@
     source.srcset = links[index].href.replace(/\.jpg$/, '.webp');
     image.src = links[index].href;
     image.alt = original.alt;
-    caption.textContent = links[index].closest('figure').querySelector('figcaption').textContent;
+    image.width = Number(original.getAttribute('width'));
+    image.height = Number(original.getAttribute('height'));
+    caption.textContent = links[index].closest('figure').querySelector('figcaption').innerText.replace(/\s+/g, ' ').trim();
     count.textContent = `${index + 1} of ${links.length}`;
   };
   links.forEach((link, position) => link.addEventListener('click', event => {

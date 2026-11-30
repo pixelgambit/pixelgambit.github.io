@@ -31,7 +31,7 @@
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="mb.css?v=29">
+  <link rel="stylesheet" href="mb.css?v=30">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -159,16 +159,14 @@
   </script>
 </head>
 <body class="mb">
-  <header class="mb-header">
+  <header class="mb-header mb-header-expanded">
     <div class="wrap">
       <a class="mb-brand" href="../" aria-label="Pixel Gambit home"><span class="pg-mark" aria-hidden="true">PG</span><span class="mb-brand-name">Pixel Gambit</span></a>
       <nav aria-label="Main navigation">
-        <a class="hide-sm" href="#trailer">Trailer</a>
-        <a class="hide-sm" href="#how">How to play</a>
-        <a href="#look">Screenshots</a>
-        <a href="#join">Test</a>
-        <a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
+        <div class="mb-nav-pages"><a class="hide-sm" href="#trailer">Trailer</a><a class="hide-sm" href="#how">How to play</a><a href="#look">Screenshots</a><a href="gallery/">Gallery</a><a href="#join">Test</a></div>
+        <div class="mb-nav-socials"><a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
         <a class="mb-social" href="https://discord.gg/ZThG7g8bFN" aria-label="Monster Bound on Discord (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21"><span>Discord</span></a>
+        <a class="mb-social" href="https://www.reddit.com/user/ericdekock/" aria-label="Eric de Kock on Reddit (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/reddit.png" alt="" width="28" height="28"><span>Reddit</span></a></div>
       </nav>
     </div>
   </header>
@@ -307,6 +305,7 @@
         <span class="mb-kicker" aria-hidden="true"><span>&#9824;&#xFE0E;</span> <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> <span>&#9827;&#xFE0E;</span></span>
         <h2 id="updates-title">News from the table</h2>
         <p class="mb-intro">Development notes, test updates and a look at what's coming.</p>
+        <p class="mb-gallery-action"><a class="mb-btn ghost small" href="gallery/">Browse artwork gallery</a></p>
         <div class="mb-updates">
           <article class="mb-panel mb-update mb-update-art">
             <figure class="mb-wip">
@@ -424,13 +423,21 @@
   </main>
 
   <footer class="mb-footer">
+    <div class="mb-bottom-actions">
+      <div class="mb-play-action">
+        <p><strong>Join the test on Google Play</strong><br>Join our Google Group first to get access.</p>
+        <a class="mb-play-badge" href="https://groups.google.com/g/pixelgambit-testers" target="_blank" rel="noopener" aria-label="Join the Google Group to test Monster Bound on Google Play (opens in a new tab)"><img src="../assets/social/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" loading="lazy" decoding="async"></a>
+      </div>
+      <div class="mb-donate-action"><p><strong>Support Monster Bound</strong><br>Enjoy the game? Help support its development.</p><a class="mb-btn gold small" href="https://paypal.me/ericdekock1982" target="_blank" rel="noopener" aria-label="Donate with PayPal (opens in a new tab)">Donate with PayPal</a></div>
+    </div>
     <div class="wrap">
       <span>© 2026 Pixel Gambit</span>
       <nav class="mb-footer-social" aria-label="Pixel Gambit on YouTube and Discord">
         <a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
         <a class="mb-social" href="https://discord.gg/ZThG7g8bFN" aria-label="Monster Bound on Discord (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21"><span>Discord</span></a>
       </nav>
-      <a href="#next">News and artwork</a>
+      <a href="gallery/">Artwork gallery</a>
+      <a href="#next">News</a>
       <a href="../">All apps and games</a>
     </div>
   </footer>
@@ -452,7 +459,7 @@
     </div>
     <p class="mb-viewer-help">Swipe or use the arrows to browse. Press Escape or Close to return.</p>
   </dialog>
-  <script src="mb.js?v=8" defer></script>
-  <script src="enhancements.js?v=3" defer></script>
+  <script src="mb.js?v=9" defer></script>
+  <script src="enhancements.js?v=4" defer></script>
 </body>
 </html>

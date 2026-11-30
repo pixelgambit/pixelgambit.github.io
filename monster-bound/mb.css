@@ -430,3 +430,51 @@ body.mb .mb-banner-heading img { height: auto; }
 @media (max-width: 480px) {
   .mb-hero.mb-hero-banner { padding-top: 106px; }
 }
+
+/* Sticky navigation, artwork gallery and footer actions. */
+.mb-header { position: sticky; inset: auto; top: 0; z-index: 20; }
+html:has(body.mb) { scroll-padding-top: var(--mb-header-offset, 84px); }
+body.mb > main { padding-top: 0; }
+.mb-hero, .mb-hero.mb-hero-short { padding-top: 56px; }
+.mb-hero.mb-hero-banner { padding-top: 0; }
+.mb-nav-pages, .mb-nav-socials { display: flex; align-items: center; gap: 18px; }
+.mb-header-expanded nav { gap: 24px; }
+.mb-header nav a[aria-current="page"] { opacity: 1; color: var(--mb-gold-hi); text-decoration: underline; text-underline-offset: 6px; }
+.mb-gallery-action { text-align: center; margin: 24px 0; }
+.mb-art-section { padding-top: 24px; }
+.mb-art-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin: 28px auto; max-width: 1080px; }
+.mb-art-card { min-width: 0; padding: 20px; }
+.mb-art-card figure { margin: 0; }
+.mb-art-card picture, .mb-art-card img { display: block; width: 100%; }
+body.mb .mb-art-card img { height: auto; background: white; border-radius: 8px; }
+.mb-art-card .mb-gallery-open { display: block; border-radius: 8px; }
+.mb-art-card .mb-gallery-open:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
+.mb-art-card figcaption { margin-top: 20px; text-align: center; }
+body.mb .mb-art-card h2 { font-size: 1.5rem; letter-spacing: .06em; margin: 10px 0 8px; }
+.mb-art-card figcaption p, .mb-art-description p { color: var(--mb-muted); margin: 8px 0; }
+.mb-art-description { margin-top: 20px; font-size: .9rem; }
+.mb-art-description a { display: inline-block; padding: 12px 0; }
+.mb-bottom-actions { max-width: 900px; margin: 0 auto 32px; padding: 0 24px 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; text-align: center; border-bottom: 1px solid var(--mb-line); }
+.mb-bottom-actions p { font-size: .9rem; color: var(--mb-muted); margin: 0 0 12px; }
+.mb-bottom-actions strong { color: var(--mb-gold-hi); }
+.mb-play-badge { display: inline-block; max-width: 100%; }
+body.mb .mb-play-badge img { display: block; width: 210px; height: auto; margin: -8px auto; }
+.mb-scroll-marker { position: absolute; top: 400px; left: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.mb-back-top { position: fixed; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); right: 20px; z-index: 15; min-width: 48px; min-height: 48px; padding: 10px 14px; border: 1px solid var(--mb-gold); border-radius: 999px; background: var(--mb-ink); color: var(--mb-gold-hi); font: inherit; font-weight: 700; cursor: pointer; box-shadow: 0 4px 16px #0008; }
+.mb-back-top[hidden] { display: none; }
+.mb-back-top:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 4px; }
+body:has(.mb-lightbox[open]) .mb-back-top { visibility: hidden; }
+@media (max-width: 1100px) { .mb-header-expanded nav a.hide-sm { display: none; } }
+@media (max-width: 900px) { .mb-header-expanded .mb-social span { display: none; } .mb-header-expanded nav a.mb-social { justify-content: center; min-width: 44px; } }
+@media (max-width: 760px) { body:has(.mb-mobile-join:not([hidden])) .mb-back-top { bottom: calc(88px + env(safe-area-inset-bottom, 0px)); } }
+@media (max-width: 700px) { .mb-art-grid, .mb-bottom-actions { grid-template-columns: 1fr; } .mb-art-grid { max-width: 520px; } }
+@media (max-width: 600px) {
+  .mb-header-expanded .wrap { flex-wrap: nowrap; justify-content: space-between; gap: 12px; }
+  .mb-header-expanded nav { width: auto; min-width: 0; flex: 1; flex-wrap: wrap; justify-content: center; gap: 4px 20px; }
+  .mb-nav-pages { gap: 14px; } .mb-nav-socials { gap: 8px; }
+  .mb-header-expanded nav a { display: flex; align-items: center; min-height: 44px; font-size: .72rem; letter-spacing: .05em; }
+  .mb-hero, .mb-hero.mb-hero-short { padding-top: 40px; }
+  .mb-hero.mb-hero-banner { padding-top: 0; }
+  .mb-back-top { right: 12px; }
+}
+@media print { .mb-back-top { display: none; } .mb-header { position: static; } }

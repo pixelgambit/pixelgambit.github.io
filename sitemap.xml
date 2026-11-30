@@ -22,4 +22,9 @@
   <url>
     <loc>https://pixelgambit.github.io/fastline/privacy/</loc>
   </url>
+  <url>
+    <loc>https://pixelgambit.github.io/monster-bound/gallery/</loc>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/wip/orc-wip.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/wip/goblin-wip.jpg</image:loc></image:image>
+  </url>
 </urlset>
