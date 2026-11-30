@@ -5,6 +5,7 @@
   </url>
   <url>
     <loc>https://pixelgambit.github.io/monster-bound/</loc>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/title.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/room-of-four.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/card-viewer.jpg</image:loc></image:image>
