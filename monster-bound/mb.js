@@ -81,6 +81,9 @@
       // parts of a hero and text-only group cards still play their entrance. Images
       // never wait to appear.
       if (element.getBoundingClientRect().top < window.innerHeight) {
+        // The Monster Bound banner hero shows at once: it is the page's largest
+        // element on phones, and fading it in delayed it by over a second.
+        if (element.closest('.mb-hero-banner')) continue;
         if (step >= 0) {
           element.style.setProperty('--mb-reveal-delay', `${step}ms`);
           element.classList.add('mb-reveal-visible');
