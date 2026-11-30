@@ -422,7 +422,7 @@ body.mb.fl ol.steps .mb-btn { width: auto; }
 .mb-banner-heading { display: block; max-width: 2000px; margin: 0 auto; font-size: 0; line-height: 0; }
 .mb-banner-heading picture, .mb-banner-heading img { display: block; width: 100%; }
 body.mb .mb-banner-heading img { height: auto; }
-.mb-hero-banner .mb-tagline { margin-top: 0; }
+.mb-hero-banner .mb-tagline { margin-top: 32px; }
 .mb-hero-banner .mb-gameplay-intro p { margin: 0; color: var(--mb-muted); font-size: .95rem; }
 @media (max-width: 600px) {
   body.mb .mb-banner-heading img { height: 200px; object-fit: cover; object-position: center; }
