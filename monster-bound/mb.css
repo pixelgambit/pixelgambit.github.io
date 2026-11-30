@@ -526,7 +526,7 @@ body:has(.mb-lightbox[open]) .mb-back-top { visibility: hidden; }
 @media (max-width: 360px) { .mb-header:has(.mb-brands) nav a.mb-social { min-width: 28px; } }
 /* The MB disc's letters fill about half of it, so it is drawn larger than the
    PG box to match; on phones the Monster Bound pages show only the MB brand. */
-.mb-game-icon { width: 40px; height: 40px; margin: -3px 0; }
+.mb-game-icon { width: 36px; height: 36px; margin: -1px 0; box-sizing: border-box; border: 1.5px solid var(--mb-gold); background: #171310; }
 @media (max-width: 600px) {
   .mb-brands > .mb-brand:first-child { display: none; }
   .mb-brand-game { padding-left: 0; border-left: 0; }
