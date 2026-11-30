@@ -500,3 +500,27 @@ body:has(.mb-lightbox[open]) .mb-back-top { visibility: hidden; }
   .mb-header nav a.mb-social, .mb-header-expanded nav a.mb-social { min-width: 30px; }
   .mb-header .mb-social-icon { max-width: 26px; height: auto; }
 }
+
+/* Monster Bound pages: the game's own brand (MB icon, gold title lettering) sits
+   beside Pixel Gambit's and links to the Monster Bound page (2026-11-30). */
+.mb-brands { display: flex; align-items: center; gap: 18px; min-width: 0; }
+.mb-brand-game { gap: 10px; padding-left: 18px; border-left: 1px solid var(--mb-line); }
+.mb-game-icon { width: 34px; height: 34px; flex: none; border-radius: 50%; }
+.mb-header .mb-game-name { font-family: "Cinzel Decorative", "Cinzel Fallback", "Noto Serif", serif; font-weight: 700; font-size: 1.05rem; letter-spacing: .02em; color: var(--mb-gold-hi); }
+.mb-brand-game:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
+@media (max-width: 600px) {
+  .mb-brands { gap: 4px; }
+  .mb-brand-game { padding-left: 4px; }
+  .mb-header nav a.mb-social, .mb-header-expanded nav a.mb-social { min-width: 34px; }
+}
+@media (max-width: 360px) {
+  .mb-header nav a.mb-social, .mb-header-expanded nav a.mb-social { min-width: 28px; }
+}
+/* Room for both brands: social links are icons only on these pages, the game
+   name gives way to its icon below 900px, and the phone menu starts at 760px. */
+.mb-header:has(.mb-brands) nav .mb-social span { display: none; }
+.mb-header:has(.mb-brands) nav a.mb-social { justify-content: center; min-width: 44px; }
+@media (max-width: 900px) { .mb-header:has(.mb-brands) .mb-game-name { display: none; } }
+@media (max-width: 760px) { .mb-header:has(.mb-brands) nav a.hide-xs { display: none; } }
+@media (max-width: 600px) { .mb-header:has(.mb-brands) nav a.mb-social { min-width: 34px; } }
+@media (max-width: 360px) { .mb-header:has(.mb-brands) nav a.mb-social { min-width: 28px; } }
