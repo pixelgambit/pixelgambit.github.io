@@ -454,7 +454,7 @@ body.mb .mb-art-card h2 { font-size: 1.5rem; letter-spacing: .06em; margin: 10px
 .mb-art-card figcaption p, .mb-art-description p { color: var(--mb-muted); margin: 8px 0; }
 .mb-art-description { margin-top: 20px; font-size: .9rem; }
 .mb-art-description a { display: inline-block; padding: 12px 0; }
-.mb-bottom-actions { max-width: 900px; margin: 0 auto 32px; padding: 0 24px 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; text-align: center; border-bottom: 1px solid var(--mb-line); }
+.mb-bottom-actions { max-width: 900px; margin: 0 auto 32px; padding: 32px 24px; display: grid; align-items: center; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; text-align: center; border-bottom: 1px solid var(--mb-line); }
 .mb-bottom-actions p { font-size: .9rem; color: var(--mb-muted); margin: 0 0 12px; }
 .mb-bottom-actions strong { color: var(--mb-gold-hi); }
 .mb-play-badge { display: inline-block; max-width: 100%; }
