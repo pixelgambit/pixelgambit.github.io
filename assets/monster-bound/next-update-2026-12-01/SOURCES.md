@@ -31,3 +31,14 @@ Website derivatives: FFmpeg, Lanczos resize, JPG quality 2 and WebP quality 88. 
 - vintage.jpg: d9b06b3c0b40d9eb6b283a78f21f21fb3553efbc04adbc0579679821979cc107
 - vintage.webp: 0bf3375e71353df37cfb2d23dce8cd51c5db91634f6d3efd8c5d3c12713f71bd
 - vintage-800.webp: a17f0b7435f70a9305449a7cd89150f7d846592cf690fcca5ffa2c8fe9f52253
+
+
+## Vintage preview layout, 1 December 2026
+
+Removed the visible asset-credit line at the user's request. All six cards now use the same size and aligned edges, with regular spacing within each group and a larger gap between fronts and backs. Reduced the canvas to 1920x900 to remove excess bottom space. Attribution and source records remain in the site's general credits and this file.
+
+Source PNG SHA-256: 4651cc278eaa619ecff144a0ebb90fb0fc217539bcd5a1da3df7b784a253ef92. Website dimensions: 1600x750 and 800x375. New filenames avoid a cached copy of the earlier layout.
+
+- vintage-no-credit.jpg: c5e0a98f60e74a936cd67d5da7a17adb9ee415d08d2991c07daad29e93478c5f
+- vintage-no-credit.webp: 86568c64946c42a6e36971caa2b9b8e31460ec3cce29f2ef95fd3d7615fd2caa
+- vintage-no-credit-800.webp: 776ab2d37c3d6e09c6ecfc4abc70d7bc0dac758bcb22d8a91224f35bedc75991
