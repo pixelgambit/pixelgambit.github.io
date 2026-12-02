@@ -593,3 +593,16 @@ body:has(.mb-lightbox[open]) .mb-back-top { visibility: hidden; }
   .mb-home .mb-rule-card { padding: 14px 18px; }
   .mb-home .mb-rule-card summary { min-height: 56px; }
 }
+
+/* Keep related panels on the same grid and card headings on one baseline. */
+.mb-home .mb-status { max-width: 760px; }
+.mb-home .mb-quick-rules { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+.mb-rule-heading { align-self: start; }
+.mb-home .mb-browse-row { max-width: 792px; }
+body.mb .mb-browse-row h2 { text-align: left; }
+@media (max-width: 900px) {
+  .mb-home .mb-quick-rules { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .mb-home .mb-rule-card { padding: 14px 18px; }
+  .mb-home .mb-rule-card summary { min-height: 56px; }
+}
+@media (max-width: 760px) { body.mb .mb-browse-row h2 { text-align: center; } }
