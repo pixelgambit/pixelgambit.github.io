@@ -32,7 +32,7 @@
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="mb.css?v=39">
+  <link rel="stylesheet" href="mb.css?v=40">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -184,15 +184,13 @@
         </picture>
       </h1>
       <div class="wrap">
-        <p class="mb-tagline">A free, offline roguelike card game for Android. Crawl through a 44-card dungeon: fight monsters, bind weapons and ration your potions, one room at a time.</p>
+        <p class="mb-tagline">One deck. Twenty health. A free, offline dungeon crawler for Android.</p>
         <div class="mb-badges"><span>Android</span><span>Free</span><span>No ads</span><span class="live">Testers wanted</span></div>
         <div class="mb-actions">
           <a class="mb-btn gold" id="hero-join" href="#join">Join the Android test</a>
           <a class="mb-btn" href="#how">How to play</a>
         </div>
-        <div class="mb-gameplay-intro">
-          <p>Deal four cards. Decide what to fight, what to keep and when to escape. See the game in action in the trailer.</p>
-        </div>
+        <div class="mb-gameplay-intro"><p>See the dungeon in action.</p></div>
         <div class="mb-shot mb-video mb-trailer-preview" id="trailer">
           <picture><source type="image/webp" srcset="../assets/monster-bound/title-800.webp 800w, ../assets/monster-bound/title.webp 1600w" sizes="(min-width: 880px) 848px, calc(100vw - 32px)"><img src="../assets/monster-bound/title.jpg" alt="Monster Bound trailer preview: a fan of Classic playing cards on a dark wood table" width="1600" height="900" decoding="async"></picture>
           <button class="mb-play-trailer" type="button" hidden><img src="../assets/social/youtube.png" alt="" width="40" height="28"><span>Play trailer</span></button>
@@ -201,56 +199,6 @@
         <p class="mb-trailer-link"><a href="https://www.youtube.com/watch?v=bQuC0HTsD5k" target="_blank" rel="noopener" aria-label="Watch the trailer on YouTube (opens in a new tab)">Watch on YouTube &#8599;</a></p>
       </div>
     </section>
-
-    <section class="mb-section" id="how">
-      <div class="wrap">
-        <span class="mb-kicker" aria-hidden="true"><span>&#9824;&#xFE0E;</span> <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> <span>&#9827;&#xFE0E;</span></span>
-        <h2>How to play Monster Bound</h2>
-        <p class="mb-intro">You start with 20 health and a shuffled deck. Each room puts four cards on the table, and you must deal with three of them before you can move on. The fourth stays behind and becomes part of the next room.</p>
-        <div class="mb-cards">
-          <div class="mb-card">
-            <span class="corner" aria-hidden="true">K<br>&#9824;&#xFE0E;</span><span class="corner br" aria-hidden="true">K<br>&#9824;&#xFE0E;</span>
-            <div class="pip" aria-hidden="true">&#9824;&#xFE0E;&#9827;&#xFE0E;</div>
-            <h3>Monsters</h3>
-            <div class="suits">Spades and clubs</div>
-            <p>Hit you for their rank, 2 up to 14 for an Ace. Fight them with a weapon or with your fists.</p>
-          </div>
-          <div class="mb-card">
-            <span class="corner red" aria-hidden="true">10<br>&#9830;&#xFE0E;</span><span class="corner br red" aria-hidden="true">10<br>&#9830;&#xFE0E;</span>
-            <div class="pip red" aria-hidden="true">&#9830;&#xFE0E;</div>
-            <h3>Weapons</h3>
-            <div class="suits">Diamonds</div>
-            <p>Soak up a monster's damage. Once a weapon kills, it is bound: it can only face monsters no stronger than the last one it beat.</p>
-          </div>
-          <div class="mb-card">
-            <span class="corner red" aria-hidden="true">7<br>&#9829;&#xFE0E;</span><span class="corner br red" aria-hidden="true">7<br>&#9829;&#xFE0E;</span>
-            <div class="pip red" aria-hidden="true">&#9829;&#xFE0E;</div>
-            <h3>Potions</h3>
-            <div class="suits">Hearts</div>
-            <p>Heal you, up to 20. Only one potion works per room, so a second is simply thrown away.</p>
-          </div>
-        </div>
-        <div class="mb-faq mb-overview-details"><details class="mb-panel"><summary>Escape, victory and scoring</summary><p>Don't like a room? Escape it before you touch a card, and its cards go to the bottom of the deck. You can't escape two rooms in a row, so pick your moment. Clear the whole deck to win: your score is the health you have left, plus the last card's value if it was a potion and you're at full health. Fall, and your score is minus the monsters still waiting in the dungeon.</p></details><details class="mb-panel"><summary>More game features</summary>
-        <ul class="mb-features">
-          <li><strong>Real playing cards.</strong> A classic deck with public-domain court figures and pip layouts, and blue or red backs.</li>
-          <li><strong>A real table.</strong> Cards are shuffled, dealt and played like physical cards, with sound, a shake when a blow lands and a buzz in your hand.</li>
-          <li><strong>Pick your table.</strong> Green felt, dark wood, or real photographed cloth, wood, stone and leather.</li>
-          <li><strong>Every choice shows its cost.</strong> Lift a card and it tells you the health each move leaves you, or warns you it would be fatal.</li>
-          <li><strong>See the dungeon.</strong> Tap the deck to see every card still to come, or the discard pile to see what is gone.</li>
-          <li><strong>Hints when you want them.</strong> Ask for the best move and the reason for it, or switch on short tips the first time each situation comes up.</li>
-          <li><strong>A report on every run.</strong> How it ended, your health room by room, every monster and what killed it. Records keep your bests, your totals and your nemesis.</li>
-          <li><strong>Pick up where you left off.</strong> A run in progress is saved as you play.</li>
-        </ul>
-        </details></div>
-      </div>
-    </section>
-
-    <section class="mb-section mb-compact-section" id="look"><div class="wrap mb-browse-row"><div><h2>See the dungeon</h2><p>Take a closer look at the cards, battles and run reports.</p></div><a class="mb-btn small" href="screenshots/">View screenshots</a></div></section>
-
-    <section class="mb-section mb-compact-section" id="next" aria-labelledby="updates-title"><div class="wrap"><h2 id="updates-title">News from the table</h2><div class="mb-updates mb-news-previews">
-          <article class="mb-panel mb-update" id="special-arsenal-vintage"><p class="mb-update-meta"><time datetime="2026-12-01">1 December 2026</time> <span>Next update preview</span></p><h3>Special Arsenal and the Vintage deck</h3><p>Four special diamonds to save for a difficult room, plus a worn playing-card deck with two backs.</p><a href="news/#special-arsenal-vintage">Read the update</a></article>
-          <article class="mb-panel mb-update"><p class="mb-update-meta"><time datetime="2026-11-29">29 November 2026</time> <span>Artwork</span></p><h3>A hand-drawn deck in progress</h3><p>Take a look at Roger Hutton's work-in-progress Orc and Goblin drawings.</p><a href="gallery/">Browse the artwork</a></article>
-        </div><p class="mb-gallery-action"><a href="news/">All development news</a></p></div></section>
 
     <section class="mb-section" id="join">
       <div class="wrap">
@@ -261,24 +209,6 @@
           <span class="dot" aria-hidden="true"></span>
           <p><strong>The Android test is open.</strong> Installation is immediate for some people. Others need to wait after joining the group before Google Play recognises their access. If the app isn't available yet, stay in the group and try again later.</p>
         </div>
-        <details class="mb-panel mb-save-link"><summary>Save the signup link for later</summary>
-        <div class="mb-return-tools">
-          <div class="mb-return-copy">
-            <h3 class="mb-sr-only">Your signup link</h3>
-            <p>Save the signup link so you can try again after Google Play has updated your access. It brings you back to all three steps.</p>
-            <label class="mb-copy-label" for="signup-return-url">Signup link</label>
-            <div class="mb-copy-row">
-              <input class="mb-signup-link" id="signup-return-url" type="text" value="https://pixelgambit.github.io/monster-bound/#join" readonly spellcheck="false" autocapitalize="off" aria-describedby="signup-copy-feedback">
-              <button class="mb-btn gold small mb-copy-button" id="copy-signup-link" type="button" hidden>Copy signup link</button>
-            </div>
-            <p class="mb-copy-feedback" id="signup-copy-feedback" role="status" aria-live="polite">Copy this link into your notes or a message to yourself.</p>
-          </div>
-          <figure class="mb-signup-qr">
-            <img src="../assets/monster-bound/signup-qr.svg" alt="QR code to open the Monster Bound signup steps on your phone" width="180" height="180" loading="lazy" decoding="async">
-            <figcaption>On a computer? Scan with your phone's camera to open these steps.</figcaption>
-          </figure>
-        </div>
-        </details>
         <ol class="mb-steps">
           <li class="mb-panel">
             <strong>Join the testers group</strong>
@@ -300,25 +230,8 @@
           <h3>Installed? Please stay in the test.</h3>
           <p>Please don't uninstall after your first run. Keep Monster Bound installed, stay opted in and play when you can until we announce that the test is finished. Your feedback helps us prepare for launch. We'll email you through the testers group and post on Discord when you're free to leave.</p>
         </div>
-        <div class="mb-home-faq" id="faq">
-        <h2 id="faq-title">Monster Bound questions</h2>
-        <div class="mb-faq">
-          <details class="mb-panel">
-            <summary>Is Monster Bound free, and can I play offline?</summary>
-            <p>Yes. Monster Bound is free, with no ads or in-app purchases. After installing it from Google Play, you can play offline. The game does not require an account and saves your progress on your phone.</p>
-          </details>
-          <details class="mb-panel">
-            <summary>How do I install the Android test?</summary>
-            <p><a href="#join">Follow the three installation steps above</a>: join the Pixel Gambit testers group, opt in on Google Play and install from the testing page. Use the same Google account for the group and Play. Access may work immediately or take time to update after you join. <a href="#test-help">See installation help</a> if the app is unavailable.</p>
-          </details>
-          <details class="mb-panel">
-            <summary>Is Monster Bound a solo game like Scoundrel?</summary>
-            <p>Yes. It is a single-player roguelike card game inspired by Scoundrel, the solo card game by Zach Gage and Kurt Bieg. A run starts with 20 health and a shuffled 44-card dungeon. Clear the deck to win. <a href="http://www.stfj.net/art/2011/Scoundrel.pdf" target="_blank" rel="noopener">Read the original Scoundrel rules<span class="mb-sr-only"> (PDF, opens in a new tab)</span></a>.</p>
-          </details>
-        </div>
-        </div>
-        <div class="mb-test-help" id="test-help">
-          <h3>Can't install yet?</h3>
+        <details class="mb-panel mb-install-help" id="test-help"><summary>Need help installing?</summary>
+          <div class="mb-faq">
           <details class="mb-panel">
             <summary>I've joined the group, but the app isn't available</summary>
             <p>This can happen while Google Play catches up with your group membership. Some people get access immediately; others need to wait. Stay in the group, wait and reopen the testing link later.</p>
@@ -327,14 +240,80 @@
             <summary>I'm opted in, but Play still won't let me install</summary>
             <p>Check that the Play Store is using the account you opted in with. If it is, wait and try the download link on the testing page again later. Access can take time to update after joining or opting in.</p>
           </details>
+          </div>
+          <h3>Save the signup link for later</h3>
+        <div class="mb-return-tools">
+          <div class="mb-return-copy">
+            <h3 class="mb-sr-only">Your signup link</h3>
+            <p>Save the signup link so you can try again after Google Play has updated your access. It brings you back to all three steps.</p>
+            <label class="mb-copy-label" for="signup-return-url">Signup link</label>
+            <div class="mb-copy-row">
+              <input class="mb-signup-link" id="signup-return-url" type="text" value="https://pixelgambit.github.io/monster-bound/#join" readonly spellcheck="false" autocapitalize="off" aria-describedby="signup-copy-feedback">
+              <button class="mb-btn gold small mb-copy-button" id="copy-signup-link" type="button" hidden>Copy signup link</button>
+            </div>
+            <p class="mb-copy-feedback" id="signup-copy-feedback" role="status" aria-live="polite">Copy this link into your notes or a message to yourself.</p>
+          </div>
+          <figure class="mb-signup-qr">
+            <img src="../assets/monster-bound/signup-qr.svg" alt="QR code to open the Monster Bound signup steps on your phone" width="180" height="180" loading="lazy" decoding="async">
+            <figcaption>On a computer? Scan with your phone's camera to open these steps.</figcaption>
+          </figure>
         </div>
+        </details>
+        <div class="mb-home-faq" id="faq">
+        <h2 id="faq-title">Monster Bound questions</h2>
+        <div class="mb-faq">
+          <details class="mb-panel">
+            <summary>Is Monster Bound free, and can I play offline?</summary>
+            <p>Yes. Monster Bound is free, with no ads or in-app purchases. After installing it from Google Play, you can play offline. The game does not require an account and saves your progress on your phone.</p>
+          </details>
+          <details class="mb-panel">
+            <summary>Is Monster Bound a solo game like Scoundrel?</summary>
+            <p>Yes. It is a single-player roguelike card game inspired by Scoundrel, the solo card game by Zach Gage and Kurt Bieg. A run starts with 20 health and a shuffled 44-card dungeon. Clear the deck to win. <a href="http://www.stfj.net/art/2011/Scoundrel.pdf" target="_blank" rel="noopener">Read the original Scoundrel rules<span class="mb-sr-only"> (PDF, opens in a new tab)</span></a>.</p>
+          </details>
+        </div>
+        </div>
+
         <p class="mb-feedback"><strong>Found a bug?</strong> Post it on the <a href="https://discord.gg/ZThG7g8bFN" target="_blank" rel="noopener">Monster Bound Discord</a>, use "Send feedback" on Monster Bound's Play Store page, or email <a href="mailto:ericdekock@gmail.com">ericdekock@gmail.com</a>.</p>
         <p class="mb-discord-action"><a class="mb-btn gold small" href="https://discord.gg/ZThG7g8bFN" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21">Join the Discord</a></p>
 
-        <p class="mb-credit">Monster Bound is inspired by <a href="http://www.stfj.net/art/2011/Scoundrel.pdf" target="_blank" rel="noopener"><em>Scoundrel</em><span class="mb-sr-only"> (original rules, PDF, opens in a new tab)</span></a>, a solo card game by Zach Gage and Kurt Bieg. Music by Darren Curtis and AlkaKrab. Table photographs by Jenelle van Heerden, Rob Tuytel and Dimitrios Savva (Poly Haven), Lennart Demes (ambientCG), Brady Erickson (Texturelabs), Karolina Grabowska (Kaboompics) and Everytexture. Vintage Playing Cards by <a href="https://opengameart.org/content/vintage-playing-cards" target="_blank" rel="noopener">minime453</a> (public domain). Special icons by Carl Olsen, sbed and Lorc, via <a href="https://game-icons.net/" target="_blank" rel="noopener">game-icons.net</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>; backgrounds removed. Fonts: Cinzel Decorative and Noto Serif (SIL Open Font License). <a href="privacy/">Privacy policy</a>.</p>
-        <p class="mb-credit mb-disclaimer" id="no-ai">No AI-generated art or music. The court figures are Byron Knoll's public-domain designs, the tables are real photographs and the music is by human composers.</p>
       </div>
     </section>
+
+    <section class="mb-section" id="how">
+      <div class="wrap">
+        <span class="mb-kicker" aria-hidden="true"><span>&#9824;&#xFE0E;</span> <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> <span>&#9827;&#xFE0E;</span></span>
+        <h2>How to play Monster Bound</h2>
+        <p class="mb-intro">You start with 20 health and a shuffled deck. Each room puts four cards on the table, and you must deal with three of them before you can move on. The fourth stays behind and becomes part of the next room.</p>
+        <div class="mb-cards mb-quick-rules">
+          <details class="mb-card mb-rule-card"><summary><span class="pip" aria-hidden="true">&#9824;&#xFE0E;</span><span class="mb-rule-heading"><strong>Monsters</strong><span>Fight with a weapon or your fists.</span></span></summary><p>Spades and clubs are monsters. They hit for their rank: 2 up to 14 for an Ace. Fight them with a weapon or with your fists.</p></details>
+          <details class="mb-card mb-rule-card"><summary><span class="pip red" aria-hidden="true">&#9830;&#xFE0E;</span><span class="mb-rule-heading"><strong>Weapons</strong><span>Reduce damage, then watch the binding.</span></span></summary><p>Diamonds are weapons. They soak up a monster's damage. Once a weapon kills, it is bound: it can only face monsters no stronger than the last one it beat.</p></details>
+          <details class="mb-card mb-rule-card"><summary><span class="pip red" aria-hidden="true">&#9829;&#xFE0E;</span><span class="mb-rule-heading"><strong>Potions</strong><span>Restore health, once per room.</span></span></summary><p>Hearts are potions. They heal you, up to 20 health. Only one potion works per room, so a second is simply thrown away.</p></details>
+        </div>
+        <div class="mb-faq mb-overview-details"><details class="mb-panel"><summary>Escape, victory and scoring</summary><p>Don't like a room? Escape it before you touch a card, and its cards go to the bottom of the deck. You can't escape two rooms in a row, so pick your moment. Clear the whole deck to win: your score is the health you have left, plus the last card's value if it was a potion and you're at full health. Fall, and your score is minus the monsters still waiting in the dungeon.</p></details><details class="mb-panel"><summary>More game features</summary>
+        <ul class="mb-features">
+          <li><strong>Real playing cards.</strong> A classic deck with public-domain court figures and pip layouts, and blue or red backs.</li>
+          <li><strong>A real table.</strong> Cards are shuffled, dealt and played like physical cards, with sound, a shake when a blow lands and a buzz in your hand.</li>
+          <li><strong>Pick your table.</strong> Green felt, dark wood, or real photographed cloth, wood, stone and leather.</li>
+          <li><strong>Every choice shows its cost.</strong> Lift a card and it tells you the health each move leaves you, or warns you it would be fatal.</li>
+          <li><strong>See the dungeon.</strong> Tap the deck to see every card still to come, or the discard pile to see what is gone.</li>
+          <li><strong>Hints when you want them.</strong> Ask for the best move and the reason for it, or switch on short tips the first time each situation comes up.</li>
+          <li><strong>A report on every run.</strong> How it ended, your health room by room, every monster and what killed it. Records keep your bests, your totals and your nemesis.</li>
+          <li><strong>Pick up where you left off.</strong> A run in progress is saved as you play.</li>
+        </ul>
+        </details></div>
+      </div>
+    </section>
+
+    <section class="mb-section mb-compact-section" id="look"><div class="wrap mb-browse-row"><div><h2>See the dungeon</h2><p>Take a closer look at the cards, battles and run reports.</p></div><a class="mb-btn small" href="screenshots/">View screenshots</a></div></section>
+
+    <section class="mb-section mb-compact-section" id="next" aria-labelledby="updates-title"><div class="wrap"><h2 id="updates-title">News from the table</h2><div class="mb-updates mb-news-previews">
+          <article class="mb-panel mb-update" id="special-arsenal-vintage"><p class="mb-update-meta"><time datetime="2026-12-01">1 December 2026</time> <span>Next update preview</span></p><h3>Special Arsenal and the Vintage deck</h3><p>Four special diamonds give you new choices for a difficult room. The Vintage deck brings worn playing cards with two backs.</p><a href="news/#special-arsenal-vintage">Read the update</a></article>
+        </div><p class="mb-gallery-action"><a href="news/">Read all news</a></p></div></section>
+
+    <div class="wrap mb-home-credits">
+        <p class="mb-credit">Monster Bound is inspired by <a href="http://www.stfj.net/art/2011/Scoundrel.pdf" target="_blank" rel="noopener"><em>Scoundrel</em><span class="mb-sr-only"> (original rules, PDF, opens in a new tab)</span></a>, a solo card game by Zach Gage and Kurt Bieg. Music by Darren Curtis and AlkaKrab. Table photographs by Jenelle van Heerden, Rob Tuytel and Dimitrios Savva (Poly Haven), Lennart Demes (ambientCG), Brady Erickson (Texturelabs), Karolina Grabowska (Kaboompics) and Everytexture. Vintage Playing Cards by <a href="https://opengameart.org/content/vintage-playing-cards" target="_blank" rel="noopener">minime453</a> (public domain). Special icons by Carl Olsen, sbed and Lorc, via <a href="https://game-icons.net/" target="_blank" rel="noopener">game-icons.net</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>; backgrounds removed. Fonts: Cinzel Decorative and Noto Serif (SIL Open Font License). <a href="privacy/">Privacy policy</a>.</p>
+        <p class="mb-credit mb-disclaimer" id="no-ai">No AI-generated art or music. The court figures are Byron Knoll's public-domain designs, the tables are real photographs and the music is by human composers.</p>
+    </div>
   </main>
 
   <footer class="mb-footer">
@@ -361,7 +340,7 @@
     <a class="mb-btn gold small" href="#join">Join the test</a>
   </aside>
 
-  <script src="mb.js?v=12" defer></script>
+  <script src="mb.js?v=13" defer></script>
   <script src="enhancements.js?v=4" defer></script>
 </body>
 </html>

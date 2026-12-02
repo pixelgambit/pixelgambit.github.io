@@ -128,3 +128,19 @@
     if (event.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus(); }
   });
 })();
+
+/* Shared help links reveal their disclosure, including links from other pages. */
+(() => {
+  const revealHash = () => {
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    if (!id) return;
+    let target = document.getElementById(id);
+    if (!target) return;
+    for (let parent = target; parent; parent = parent.parentElement) {
+      if (parent.tagName === 'DETAILS') parent.open = true;
+    }
+  };
+  revealHash();
+  window.addEventListener('hashchange', revealHash);
+})();

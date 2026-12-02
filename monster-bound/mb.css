@@ -568,3 +568,28 @@ body:has(.mb-lightbox[open]) .mb-back-top { visibility: hidden; }
   .mb-home .mb-section { padding-top: 36px; }
 }
 @media (max-width: 360px) { .mb-explore summary { font-size: .7rem; letter-spacing: .04em; } .mb-header nav a.mb-test-link { gap: 7px; } }
+
+/* Signup comes first; card rules and installation help expand on demand. */
+.mb-home .mb-news-previews { grid-template-columns: minmax(0, 1fr); max-width: 760px; margin-left: auto; margin-right: auto; }
+.mb-rule-card { padding: 20px; text-align: left; box-shadow: 0 8px 18px #0005; }
+.mb-rule-card summary { display: grid; grid-template-columns: 36px minmax(0, 1fr) 10px; gap: 12px; align-items: center; cursor: pointer; list-style: none; min-height: 80px; }
+.mb-rule-card summary::-webkit-details-marker { display: none; }
+.mb-rule-card summary::after { content: ''; width: 7px; height: 7px; border-right: 2px solid; border-bottom: 2px solid; transform: translateY(-2px) rotate(45deg); }
+.mb-rule-card[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.mb-rule-card summary:focus-visible { outline: 2px solid #6d4510; outline-offset: 5px; }
+.mb-rule-card .pip { font-size: 2rem; text-align: center; }
+.mb-rule-heading strong { display: block; font-size: 1rem; letter-spacing: .04em; }
+.mb-rule-heading > span { display: block; font-size: .9rem; color: #3a2d20; line-height: 1.5; margin-top: 4px; }
+.mb-rule-card p { margin-top: 16px; padding-top: 14px; border-top: 1px solid #bfae94; }
+.mb-install-help { max-width: 760px; margin: 24px auto 0; }
+.mb-install-help > summary { cursor: pointer; min-height: 44px; align-content: center; color: var(--mb-gold-hi); font-weight: 700; }
+.mb-install-help > summary:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
+.mb-install-help .mb-faq { margin-top: 16px; }
+.mb-install-help h3 { color: var(--mb-gold-hi); font-size: 1rem; margin: 24px 0 0; }
+.mb-install-help .mb-return-tools { padding: 0; margin: 16px 0 0; }
+.mb-home-credits { max-width: 1040px; margin: 36px auto 0; }
+@media (max-width: 760px) {
+  .mb-home .mb-quick-rules { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .mb-home .mb-rule-card { padding: 14px 18px; }
+  .mb-home .mb-rule-card summary { min-height: 56px; }
+}

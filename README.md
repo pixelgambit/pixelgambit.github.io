@@ -25,7 +25,7 @@ Plain HTML and CSS, no build step.
 ## Visitor experience upkeep
 
 - The Android test has three installation steps. Keep delayed Google Group/Play access guidance near the steps and avoid a guaranteed waiting time. Keep the separate request to stay opted in and installed until the test is finished.
-- News from the table keeps two short previews under #next; full dated articles live at monster-bound/news/. Keep homepage previews current when adding news. Add actual artwork previews when supplied for public sharing, with the artist's credit/link, a WIP label, caption, date and source record. No placeholder artwork is shipped.
+- News from the table keeps one latest-update preview under #next; full dated articles live at monster-bound/news/. Keep homepage previews current when adding news. Add actual artwork previews when supplied for public sharing, with the artist's credit/link, a WIP label, caption, date and source record. No placeholder artwork is shipped.
 - Gallery links must work without JavaScript. New screenshots also need full-size WebP/JPG sources, alt text and captions for the optional viewer.
 - enhancements.js handles the mobile join bar, gallery and on-demand trailer. mb.js handles reveals, sticky-header clearance, the Top button and the mobile Explore menu. Reduced motion must not disable visitor tools.
 - YouTube and Discord links open new tabs with rel=noopener. The embedded trailer loads only after the visitor presses Play.
@@ -39,3 +39,5 @@ Plain HTML and CSS, no build step.
 - Monster Bound's artwork gallery lives at monster-bound/gallery/index.html. It collects every approved WIP artwork currently published on the news page, with Roger Hutton's credit and full-size viewing. Add approved future artwork to both locations and the gallery ImageObject metadata/sitemap; record provenance in assets/monster-bound/wip/SOURCES.md.
 - Header links include the gallery and Eric's Reddit profile on the homepage and Monster Bound pages. Shared sticky navigation measures its height for anchor clearance. The Top button jumps immediately to the page's H1.
 - The game, gallery, screenshots and news footers link the Join the testers group button to https://groups.google.com/g/pixelgambit-testers as requested. Visitors must join the group before opting in. Donations use the existing in-game PayPal destination https://paypal.me/ericdekock1982 .
+
+- Homepage signup follows the trailer. Keep the three installation steps visible; troubleshooting and return-link/QR tools live under Need help installing? (#test-help). Card explanations use native details rows, with no JavaScript required to expand them.
