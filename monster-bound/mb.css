@@ -606,3 +606,38 @@ body.mb .mb-browse-row h2 { text-align: left; }
   .mb-home .mb-rule-card summary { min-height: 56px; }
 }
 @media (max-width: 760px) { body.mb .mb-browse-row h2 { text-align: center; } }
+
+/* A readable rules guide, with the same page frame and touch targets. */
+.mb-section .wrap.mb-guide { max-width: 808px; }
+.mb-guide > section { margin: 36px 0; }
+body.mb .mb-guide h2 { text-align: left; letter-spacing: .06em; }
+.mb-guide h3 { color: var(--mb-gold-hi); font-size: 1.05rem; margin: 0 0 8px; }
+.mb-guide p, .mb-guide li { color: var(--mb-muted); }
+.mb-guide strong { color: var(--mb-cream); }
+.mb-guide p { margin: 12px 0; }
+.mb-guide li + li { margin-top: 10px; }
+.mb-guide-list { padding-left: 26px; }
+.mb-guide-contents > strong { display: block; color: var(--mb-gold-hi); margin-bottom: 8px; }
+.mb-guide-contents > div { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.mb-guide-contents a { display: inline-flex; align-items: center; min-height: 44px; }
+.mb-guide-types { display: grid; gap: 24px; }
+.mb-guide-types section { border-left: 2px solid var(--mb-line); padding-left: 20px; }
+.mb-guide-shot { margin: 24px 0; }
+.mb-guide-shot img { display: block; width: 100%; border: 1px solid var(--mb-line); border-radius: 12px; }
+.mb-guide-shot figcaption { text-align: center; color: var(--mb-muted); font-size: .9rem; margin-top: 10px; }
+.mb-guide-example { list-style: none; padding: 0; counter-reset: example; }
+.mb-guide-example li { counter-increment: example; position: relative; padding: 20px 20px 20px 66px; border: 1px solid var(--mb-line); border-radius: 12px; background: var(--mb-panel); }
+.mb-guide-example li::before { content: counter(example); position: absolute; left: 22px; top: 20px; color: var(--mb-gold-hi); font-weight: 700; }
+.mb-guide-specials > summary { cursor: pointer; color: var(--mb-gold-hi); font-weight: 700; min-height: 44px; align-content: center; }
+.mb-guide-specials > summary:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 5px; }
+.mb-guide-specials .mb-features { margin-top: 16px; grid-template-columns: minmax(0, 1fr); }
+.mb-guide .mb-gallery-action { margin-top: 32px; }
+@media (max-width: 1350px) { .mb-header:has(.mb-brands) .mb-game-name { display: none; } }
+@media (max-width: 1100px) {
+ .mb-header nav a.mb-desktop-link { display: none; }
+ .mb-explore { display: block; }
+}
+@media (max-width: 480px) {
+ .mb-guide-example li { padding: 18px 16px 18px 44px; }
+ .mb-guide-example li::before { left: 16px; top: 18px; }
+}

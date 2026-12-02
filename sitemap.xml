@@ -11,6 +11,9 @@
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/banner-vintage.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pixelgambit.github.io/monster-bound/how-to-play/</loc>
+  </url>
+  <url>
     <loc>https://pixelgambit.github.io/monster-bound/screenshots/</loc>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/title.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/room-of-four.jpg</image:loc></image:image>

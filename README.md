@@ -6,6 +6,7 @@ The Pixel Gambit website, served by GitHub Pages at https://pixelgambit.github.i
 - `fastline/`: Fastline tester page
 - `fastline/privacy/`: Fastline privacy policy (use this URL in the Play listing)
 - `monster-bound/`: Monster Bound game and tester page
+- `monster-bound/how-to-play/`: Classic rules, worked binding example and labelled Special Arsenal preview
 - `monster-bound/screenshots/`: gameplay screenshots and full-size viewer
 - `monster-bound/news/`: full development updates and previews
 - `monster-bound/privacy/`: Monster Bound privacy policy
@@ -41,3 +42,5 @@ Plain HTML and CSS, no build step.
 - The game, gallery, screenshots and news footers link the Join the testers group button to https://groups.google.com/g/pixelgambit-testers as requested. Visitors must join the group before opting in. Donations use the existing in-game PayPal destination https://paypal.me/ericdekock1982 .
 
 - Homepage signup follows the trailer. Keep the three installation steps visible; troubleshooting and return-link/QR tools live under Need help installing? (#test-help). Card explanations use native details rows, with no JavaScript required to expand them.
+
+- Keep the How to Play guide consistent with the game rules. Its Special Arsenal section is labelled as a next-update preview until release is confirmed; update it together with the news and launch copy. The homepage keeps only a brief gameplay introduction.

@@ -32,7 +32,7 @@
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/monster-bound/fonts/NotoSerif-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="mb.css?v=41">
+  <link rel="stylesheet" href="mb.css?v=42">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -164,7 +164,7 @@
     <div class="wrap">
       <div class="mb-brands"><a class="mb-brand" href="../" aria-label="Pixel Gambit home"><span class="pg-mark" aria-hidden="true">PG</span><span class="mb-brand-name">Pixel Gambit</span></a><a class="mb-brand mb-brand-game" href="./" aria-label="Monster Bound"><img class="mb-game-icon" src="../assets/monster-bound/icon-header.png?v=2" alt="" width="36" height="36"><span class="mb-brand-name mb-game-name">Monster Bound</span></a></div>
       <nav aria-label="Main navigation">
-        <div class="mb-nav-pages"><a class="mb-desktop-link" href="screenshots/">Screenshots</a><a class="mb-desktop-link" href="gallery/">Gallery</a><a class="mb-desktop-link" href="news/">News</a><details class="mb-explore"><summary>Explore</summary><div class="mb-explore-links"><a href="" aria-current="page">Game</a><a href="screenshots/">Screenshots</a><a href="gallery/">Gallery</a><a href="news/">News</a><a href="#how">How to play</a></div></details><a class="mb-test-link" href="#join" aria-label="Test: the Android test is open"><span class="mb-test-dot" aria-hidden="true"></span>Test</a></div>
+        <div class="mb-nav-pages"><a class="mb-desktop-link" href="how-to-play/">How to Play</a><a class="mb-desktop-link" href="screenshots/">Screenshots</a><a class="mb-desktop-link" href="gallery/">Gallery</a><a class="mb-desktop-link" href="news/">News</a><details class="mb-explore"><summary>Explore</summary><div class="mb-explore-links"><a href="" aria-current="page">Game</a><a href="screenshots/">Screenshots</a><a href="gallery/">Gallery</a><a href="news/">News</a><a href="how-to-play/">How to play</a></div></details><a class="mb-test-link" href="#join" aria-label="Test: the Android test is open"><span class="mb-test-dot" aria-hidden="true"></span>Test</a></div>
         <div class="mb-nav-socials"><a class="mb-social" href="https://www.youtube.com/@Pixel.Gambit" aria-label="Pixel Gambit on YouTube (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/youtube.png" alt="" width="28" height="20"><span>YouTube</span></a>
         <a class="mb-social" href="https://discord.gg/ZThG7g8bFN" aria-label="Monster Bound on Discord (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/discord.svg" alt="" width="28" height="21"><span>Discord</span></a>
         <a class="mb-social" href="https://www.reddit.com/user/ericdekock/" aria-label="Eric de Kock on Reddit (opens in a new tab)" target="_blank" rel="noopener"><img class="mb-social-icon" src="../assets/social/reddit.png" alt="" width="28" height="28"><span>Reddit</span></a></div>
@@ -188,7 +188,7 @@
         <div class="mb-badges"><span>Android</span><span>Free</span><span>No ads</span><span class="live">Testers wanted</span></div>
         <div class="mb-actions">
           <a class="mb-btn gold" id="hero-join" href="#join">Join the Android test</a>
-          <a class="mb-btn" href="#how">How to play</a>
+          <a class="mb-btn" href="how-to-play/">How to play</a>
         </div>
         <div class="mb-gameplay-intro"><p>See the dungeon in action.</p></div>
         <div class="mb-shot mb-video mb-trailer-preview" id="trailer">
@@ -279,30 +279,7 @@
       </div>
     </section>
 
-    <section class="mb-section" id="how">
-      <div class="wrap">
-        <span class="mb-kicker" aria-hidden="true"><span>&#9824;&#xFE0E;</span> <span class="r">&#9829;&#xFE0E;</span> <span class="r">&#9830;&#xFE0E;</span> <span>&#9827;&#xFE0E;</span></span>
-        <h2>How to play Monster Bound</h2>
-        <p class="mb-intro">You start with 20 health and a shuffled deck. Each room puts four cards on the table, and you must deal with three of them before you can move on. The fourth stays behind and becomes part of the next room.</p>
-        <div class="mb-cards mb-quick-rules">
-          <details class="mb-card mb-rule-card"><summary><span class="pip" aria-hidden="true">&#9824;&#xFE0E;</span><span class="mb-rule-heading"><strong>Monsters</strong><span>Fight with a weapon or your fists.</span></span></summary><p>Spades and clubs are monsters. They hit for their rank: 2 up to 14 for an Ace. Fight them with a weapon or with your fists.</p></details>
-          <details class="mb-card mb-rule-card"><summary><span class="pip red" aria-hidden="true">&#9830;&#xFE0E;</span><span class="mb-rule-heading"><strong>Weapons</strong><span>Reduce damage, then watch the binding.</span></span></summary><p>Diamonds are weapons. They soak up a monster's damage. Once a weapon kills, it is bound: it can only face monsters no stronger than the last one it beat.</p></details>
-          <details class="mb-card mb-rule-card"><summary><span class="pip red" aria-hidden="true">&#9829;&#xFE0E;</span><span class="mb-rule-heading"><strong>Potions</strong><span>Restore health, once per room.</span></span></summary><p>Hearts are potions. They heal you, up to 20 health. Only one potion works per room, so a second is simply thrown away.</p></details>
-        </div>
-        <div class="mb-faq mb-overview-details"><details class="mb-panel"><summary>Escape, victory and scoring</summary><p>Don't like a room? Escape it before you touch a card, and its cards go to the bottom of the deck. You can't escape two rooms in a row, so pick your moment. Clear the whole deck to win: your score is the health you have left, plus the last card's value if it was a potion and you're at full health. Fall, and your score is minus the monsters still waiting in the dungeon.</p></details><details class="mb-panel"><summary>More game features</summary>
-        <ul class="mb-features">
-          <li><strong>Real playing cards.</strong> A classic deck with public-domain court figures and pip layouts, and blue or red backs.</li>
-          <li><strong>A real table.</strong> Cards are shuffled, dealt and played like physical cards, with sound, a shake when a blow lands and a buzz in your hand.</li>
-          <li><strong>Pick your table.</strong> Green felt, dark wood, or real photographed cloth, wood, stone and leather.</li>
-          <li><strong>Every choice shows its cost.</strong> Lift a card and it tells you the health each move leaves you, or warns you it would be fatal.</li>
-          <li><strong>See the dungeon.</strong> Tap the deck to see every card still to come, or the discard pile to see what is gone.</li>
-          <li><strong>Hints when you want them.</strong> Ask for the best move and the reason for it, or switch on short tips the first time each situation comes up.</li>
-          <li><strong>A report on every run.</strong> How it ended, your health room by room, every monster and what killed it. Records keep your bests, your totals and your nemesis.</li>
-          <li><strong>Pick up where you left off.</strong> A run in progress is saved as you play.</li>
-        </ul>
-        </details></div>
-      </div>
-    </section>
+    <section class="mb-section" id="how"><div class="wrap"><h2>One room at a time</h2><p class="mb-intro">Start with 20 health and a 44-card dungeon. Fight monsters, equip weapons and ration your potions. Deal with three cards in each room, then choose when to move on.</p><p class="mb-gallery-action"><a class="mb-btn small" href="how-to-play/">Learn how to play</a></p></div></section>
 
     <section class="mb-section mb-compact-section" id="look"><div class="wrap mb-browse-row"><div><h2>See the dungeon</h2><p>Take a closer look at the cards, battles and run reports.</p></div><a class="mb-btn small" href="screenshots/">View screenshots</a></div></section>
 
@@ -332,7 +309,7 @@
       </nav>
       <a href="gallery/">Artwork gallery</a>
       <a href="screenshots/">Screenshots</a><a href="news/">News</a>
-      <a href="../">All apps and games</a>
+      <a href="how-to-play/">How to Play</a><a href="../">All apps and games</a>
     </div>
   </footer>
   <aside class="mb-mobile-join" aria-label="Join the Android test" hidden>
