@@ -532,3 +532,39 @@ body:has(.mb-lightbox[open]) .mb-back-top { visibility: hidden; }
   .mb-brands > .mb-brand:first-child { display: none; }
   .mb-brand-game { padding-left: 0; border-left: 0; }
 }
+
+/* Compact landing page and shared game navigation. */
+.mb-header nav a.mb-test-link { display: inline-flex; align-items: center; gap: 9px; opacity: 1; }
+.mb-test-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #6fcf6a; box-shadow: 0 0 5px #6fcf6a, 0 0 12px #6fcf6a80; }
+.mb-explore { display: none; position: relative; }
+.mb-explore summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--mb-cream); font-weight: 700; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; list-style: none; gap: 8px; }
+.mb-explore summary::-webkit-details-marker { display: none; }
+.mb-explore summary::after { content: ''; width: 6px; height: 6px; border-right: 1.5px solid; border-bottom: 1.5px solid; transform: translateY(-2px) rotate(45deg); }
+.mb-explore[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.mb-explore summary:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 3px; }
+.mb-explore-links { position: absolute; top: 100%; left: 0; min-width: 190px; padding: 12px 18px; border: 1px solid var(--mb-line); border-radius: 10px; background: var(--mb-panel); box-shadow: 0 12px 28px #0009; }
+.mb-header nav .mb-explore-links a { display: flex; align-items: center; min-height: 44px; padding: 8px 0; }
+.mb-home .mb-section { padding-top: 48px; }
+.mb-home .mb-compact-section { padding-top: 36px; }
+.mb-browse-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.mb-browse-row h2 { margin-bottom: 8px; }
+.mb-browse-row p { margin: 0; color: var(--mb-muted); }
+.mb-browse-row .mb-btn { flex: none; }
+.mb-overview-details { margin-top: 24px; }
+.mb-overview-details .mb-features { margin: 20px 0 0; }
+.mb-news-previews { margin-top: 24px; }
+.mb-news-previews .mb-update a, .mb-gallery-action > a:not(.mb-btn) { display: inline-flex; align-items: center; min-height: 44px; }
+.mb-news-archive { grid-template-columns: minmax(0, 1fr); }
+.mb-subpage-content { padding-top: 24px; }
+.mb-save-link { margin: 20px 0; }
+.mb-save-link > summary { cursor: pointer; font-weight: 700; color: var(--mb-gold-hi); min-height: 44px; align-content: center; }
+.mb-save-link .mb-return-tools { margin-bottom: 0; padding: 20px 0 0; }
+.mb-home-faq { margin-top: 32px; }
+@media (max-width: 1150px) and (min-width: 901px) { .mb-header:has(.mb-brands) .mb-game-name { display: none; } }
+@media (max-width: 760px) {
+  .mb-header nav a.mb-desktop-link { display: none; }
+  .mb-explore { display: block; }
+  .mb-browse-row { flex-direction: column; text-align: center; gap: 16px; }
+  .mb-home .mb-section { padding-top: 36px; }
+}
+@media (max-width: 360px) { .mb-explore summary { font-size: .7rem; letter-spacing: .04em; } .mb-header nav a.mb-test-link { gap: 7px; } }

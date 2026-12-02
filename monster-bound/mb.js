@@ -116,3 +116,15 @@
     observer?.disconnect();
   }
 })();
+
+/* Close the small-screen navigation on selection, outside click and Escape. */
+(() => {
+  const menu = document.querySelector('.mb-explore');
+  if (!menu) return;
+  document.addEventListener('click', event => {
+    if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+  });
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus(); }
+  });
+})();
