@@ -1,6 +1,6 @@
 # Pixel Gambit
 
-The Pixel Gambit website, served by GitHub Pages at https://pixelgambit.github.io/.
+The Pixel Gambit website, served by GitHub Pages at https://pixelgambit.co.za/ (the repository is still pixelgambit/pixelgambit.github.io; the old github.io address redirects).
 
 - `index.html`: home page listing apps looking for testers
 - `fastline/`: Fastline tester page

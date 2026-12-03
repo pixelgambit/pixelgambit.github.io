@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pixelgambit.github.io/sitemap.xml
+Sitemap: https://pixelgambit.co.za/sitemap.xml
