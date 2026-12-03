@@ -27,3 +27,15 @@ Hand-drawn by human artists for the Monster Bound hand-drawn deck. Not AI-genera
 | orc-wip.jpg | d9a0f1044b6cf09937adeeca9e58cebde5d3541cbf3fadc1a4695766cd83aa98 |
 | orc-wip.webp | f4e5dbe2712b6ac189a3417f2b2ea8e6d42590154a76996f7a2c5f1c17bbfdb6 |
 | orc-wip-600.webp | 8fb36db627f93179bba7fb07e4335063dad253b156e8f9d870766e9ef180375c |
+
+## The Skeleton (3 of Spades and 3 of Clubs)
+
+- Artist: Roger Hutton. Credited by name; no link supplied.
+- Supplied by the user on 2026-12-03 as IMG_1831.JPG (1000x1400, RGB JPEG on white). The name matches the game's official card name for monster 3 ("Skeleton", `UiStyle.NAMES`), which the old Ivory Codex deck also used (`card_themes/vintage_illustrated/full_set/deck-manifest.json`: "Skeleton", monster-03-skeleton.png).
+- skeleton-wip.jpg is the supplied file, renamed and otherwise unaltered (it is also the fallback and full-size link, so it is not re-encoded). Web copies made with FFmpeg 6.1.1: skeleton-wip.webp (1000 px, libwebp quality 86) and skeleton-wip-600.webp (600 px wide, Lanczos). No other changes to the drawing.
+
+| File | SHA-256 |
+| --- | --- |
+| skeleton-wip.jpg (= IMG_1831.JPG) | ad16f9d123cea6ac83288e42bc7ee6a5427bf958533e0a6c8c6583106551fd8e |
+| skeleton-wip.webp | 2e67bf6e65fe0debde96be0d94ac47f97534ad32f3dc99c65d3dfc7ebaacfea4 |
+| skeleton-wip-600.webp | 9161210a35fb59e3f9d0414c37cf3374b85f88d86fe7f790d9984af9165db0a6 |

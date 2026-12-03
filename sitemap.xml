@@ -43,6 +43,7 @@
   </url>
   <url>
     <loc>https://pixelgambit.co.za/monster-bound/gallery/</loc>
+    <image:image><image:loc>https://pixelgambit.co.za/assets/monster-bound/wip/skeleton-wip.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.co.za/assets/monster-bound/wip/orc-wip.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.co.za/assets/monster-bound/wip/goblin-wip.jpg</image:loc></image:image>
   </url>
