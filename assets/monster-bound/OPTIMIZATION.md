@@ -1,25 +1,43 @@
 # Optimized website images
 
-Created 2026-11-29 from the existing website JPGs. The seven gallery images are existing Monster Bound gameplay screenshots. Walnut is the existing photographed table texture. Original attribution remains in the game credits and website. No new artwork or AI-generated imagery was introduced.
+Gallery screenshots retaken 2026-12-03 from the game's main branch (0.0.130, the build in Play closed testing). All are real in-game screens rendered by Godot 4.7.2 at 1920x1080 with the official look: Vintage deck, blue back, Green Felt (title on Dark Wood), tips and hints off, release look (no debug label), saves off. Gameplay shots are AI-played runs stopped at the moment (`--ai --pose=...`). Six come from the game repository's official set (`screenshots/play-store/phone/`, taken 2026-12-03; no visual code has changed since); the title (showing v0.0.130) and the three Special Arsenal shots (`--mods=arsenal`, seed 2: `--pose=special-store`, `--pose=aim`, `--pose=pack`) were rendered fresh. No new artwork or AI-generated imagery.
 
-Encoded with FFmpeg libwebp, quality 86. Gallery images have a full-size WebP and an 800-pixel-wide WebP; walnut has a full-size WebP. JPG originals remain for fallback and sharing previews.
+`boss-weapon-or-fists.jpg` (not shown on a page) is the official set's 01 at 1600x900.
+
+Encoded with FFmpeg: Lanczos scale to 1600x900 (JPG -q:v 2, WebP quality 86) and 800x450 WebP. Walnut is the existing photographed table texture (2026-11-29).
 
 | Source | Source SHA-256 | Output | Output SHA-256 |
 | --- | --- | --- | --- |
-| title.jpg | c47866391c659aef3fa9f3b196a4e7781a09a6135675d69acba2a4b5584d7fb3 | title.webp | 48615467e2200db64e88654bec37bc05d16a24500d7c0490034a97b2b54a214c |
-| title.jpg | c47866391c659aef3fa9f3b196a4e7781a09a6135675d69acba2a4b5584d7fb3 | title-800.webp | ecaf70ee8b5642ee2700acd535043f07595d565903461e7165362ba47c05ad04 |
-| room-of-four.jpg | d19a29fc6f5b53cc8b1fd924e1a008a228caf205ae30fc342d4960dfaab4e9c8 | room-of-four.webp | 4dd2aca8461cd7d205a71acda796cf2260760e2483087465b4db4c0ef3196658 |
-| room-of-four.jpg | d19a29fc6f5b53cc8b1fd924e1a008a228caf205ae30fc342d4960dfaab4e9c8 | room-of-four-800.webp | 65fef723fd970f9b4d6fb51118a8f9e4a98013b0f9129d8d010ca4f39fbbb90e |
-| card-viewer.jpg | 0469d30246186c909dfd19ef06c3089cb6189cdb7539a7303290595ccd466e40 | card-viewer.webp | 85080d22436f16ecd42638dbd84889656274f36179897be803bb46a02858f1eb |
-| card-viewer.jpg | 0469d30246186c909dfd19ef06c3089cb6189cdb7539a7303290595ccd466e40 | card-viewer-800.webp | 5e583db5d314f6b44ba799b09ef1064654f566d9b731d3081f5e56e92b55661b |
-| bound-weapon.jpg | afdc3cae1def13cf6d4a0224dc5f003d5b1528ea0affe14192a63231bdde3b08 | bound-weapon.webp | 9528cfd82f7cb69da0688023c9c6c95f9498a651c54236e9e40cd029ac8f93d7 |
-| bound-weapon.jpg | afdc3cae1def13cf6d4a0224dc5f003d5b1528ea0affe14192a63231bdde3b08 | bound-weapon-800.webp | f7bea1614c7b08014a76f1c4202d52e05e9c3bca0b487ff6b9ae4ab8a85f6619 |
-| victory.jpg | 671f460e8081e83166c762bbc8925bc4d853e6a2d0cc309d0fc7011f5042992f | victory.webp | b8a6a9b74b0a5b654ecf9ea02aee227127f511f817eabcec21a52a093225e137 |
-| victory.jpg | 671f460e8081e83166c762bbc8925bc4d853e6a2d0cc309d0fc7011f5042992f | victory-800.webp | 23d00ace5bac06e62871c699686ac16a270301ff0e3326637a3947ce3675daeb |
-| run-report.jpg | ec2480095dfa8422848ffc42e941b390992168616ad35e5d175f4cb0b8110baa | run-report.webp | 778090d9cbd8d8ef1c22c5c5d8b8020b426353792fc8be54b2b934cbd99016cc |
-| run-report.jpg | ec2480095dfa8422848ffc42e941b390992168616ad35e5d175f4cb0b8110baa | run-report-800.webp | f77bc90a3c58b9852a70081beb05027c14735f299933bc777cad10370450c73c |
-| settings.jpg | 24cbfa8819bb9d71d309b668fc658343df8082a23058e3d926dfde3f7c92589f | settings.webp | 4ba313f363465e03e1df285669c1282b841c551eb8599c9c9df53074ea6c809b |
-| settings.jpg | 24cbfa8819bb9d71d309b668fc658343df8082a23058e3d926dfde3f7c92589f | settings-800.webp | 2fd1dd1511c042089044b598d4a5a4b925458131df41b85b7c439787b7a9e9cb |
+| build/os/title/shot_001.png | 54e068715dce2072742649cfd82899687bb9c446a16e773adf9313fe42cfc8f0 | title.jpg | 19f6344e30af40247e796a43e6661a38b7683ebdae338fd2b093052d3b4393bf |
+| build/os/title/shot_001.png | 54e068715dce2072742649cfd82899687bb9c446a16e773adf9313fe42cfc8f0 | title.webp | 20426db6c8975855641274d01e324ed7aae3c273304600c1021589f423d430d3 |
+| build/os/title/shot_001.png | 54e068715dce2072742649cfd82899687bb9c446a16e773adf9313fe42cfc8f0 | title-800.webp | 1aee7b5f7da79f629b4c7c0709c212d832dc6c26618ea884bf019c9b5ec0a458 |
+| 02-a-room-of-four.png | 88712684fe35f5b256ee67041b17f00fd96c24886ba4be7000045a479235a43c | room-of-four.jpg | 76c1aaaec6b601d276e862f0f5ff0bb03c151a69468dd3889dae1a8ec9175599 |
+| 02-a-room-of-four.png | 88712684fe35f5b256ee67041b17f00fd96c24886ba4be7000045a479235a43c | room-of-four.webp | 13a22b58bb2d1bf6062217f99612c68248310ea8aafb6e244edef52a8d42da9d |
+| 02-a-room-of-four.png | 88712684fe35f5b256ee67041b17f00fd96c24886ba4be7000045a479235a43c | room-of-four-800.webp | 3149a0e7bd475d6f03b452c9d2d6b4e2690b48c3fe89bf90919fff0f757aa37b |
+| 03-card-viewer.png | c3db44879f0af9f1cd9b99872af4cb347f969165eceff941152e6cfef9f27cfd | card-viewer.jpg | 4a5077b53119449ccf7246c1a869dfecfe00a679ad4947087a16baf32cfb35be |
+| 03-card-viewer.png | c3db44879f0af9f1cd9b99872af4cb347f969165eceff941152e6cfef9f27cfd | card-viewer.webp | 970cfb19658bee88d78d2307042740b161325492ecdecea156b37cef50d05f6c |
+| 03-card-viewer.png | c3db44879f0af9f1cd9b99872af4cb347f969165eceff941152e6cfef9f27cfd | card-viewer-800.webp | 73201eb946b12d3a65e4018d92ade1a762a88addafc16a3ec307aea9c47eeba3 |
+| 04-bound-weapon-chain.png | 73d02d620cdb32b364e9068bd19df2169a0892cbae71418c0e841bb1fd6d4dae | bound-weapon.jpg | 752c1707bd5894a6cd466afe7b3558600028721da272c8c253f2f6e815ffb4b5 |
+| 04-bound-weapon-chain.png | 73d02d620cdb32b364e9068bd19df2169a0892cbae71418c0e841bb1fd6d4dae | bound-weapon.webp | 107eb78365f19218a7835f16308b5185356e147a31d4626c7a4abfceea7b96ea |
+| 04-bound-weapon-chain.png | 73d02d620cdb32b364e9068bd19df2169a0892cbae71418c0e841bb1fd6d4dae | bound-weapon-800.webp | acbf53dc3cc0c647913105bd727249948a22198b674df39af830e1bd9f4d698e |
+| 05-victory.png | a7e8bea172f0f487c752e3f1a259f485f1f8c117f874553e39dba0fd3a8c6660 | victory.jpg | a26fc3af1413e7ed05c7efe06b04fa1f33e646f41ae14a6bc4453b2f634e757f |
+| 05-victory.png | a7e8bea172f0f487c752e3f1a259f485f1f8c117f874553e39dba0fd3a8c6660 | victory.webp | ed80438c5ab3312a45fc019d7161b73e2c393bc42c2a34ed117d7183b2295ae8 |
+| 05-victory.png | a7e8bea172f0f487c752e3f1a259f485f1f8c117f874553e39dba0fd3a8c6660 | victory-800.webp | d603621a02a06570ec1ddcd66b9d64e68e35f6dc1b7f284917ef2f311f9f40e6 |
+| 06-run-report.png | 8d2dbced8229a6c1bbb2a88ee5b049f124ba4c92d9b491a1c1be34d26524f068 | run-report.jpg | 5f6f1ccc38b6fd6d2acc6a414b8b312735f1e0c454ba567a5ff25256dd9c3002 |
+| 06-run-report.png | 8d2dbced8229a6c1bbb2a88ee5b049f124ba4c92d9b491a1c1be34d26524f068 | run-report.webp | 4be41566d6b15d33451e264033f9690d32f64e36ffd80e3c855e7b181bf149ea |
+| 06-run-report.png | 8d2dbced8229a6c1bbb2a88ee5b049f124ba4c92d9b491a1c1be34d26524f068 | run-report-800.webp | aa659f3a8b582d4735b4523240238b35837689f6952095fce838ab496822dd53 |
+| 08-settings.png | 2893cef2c59c861fecfa1be1235293954024a8ed4a6c22c0ef34731b542e80de | settings.jpg | f97c2c056a90115e926cb9c915c81d40e015d864975eb7076e31036a53371111 |
+| 08-settings.png | 2893cef2c59c861fecfa1be1235293954024a8ed4a6c22c0ef34731b542e80de | settings.webp | e6f4cba65b3b6d486eaaf99f59aa8ade91aacc7bb273d2d641fb5a7bd65181f1 |
+| 08-settings.png | 2893cef2c59c861fecfa1be1235293954024a8ed4a6c22c0ef34731b542e80de | settings-800.webp | e1939501f49b6185803c9f8448e59efebfe9a65a1492ab7d30ac46bd63c3d04d |
+| build/os/store.png | b97320557e3ae4635b29517d77617a0e11599cbcca805c02f8e0dabfd8f7ef53 | arsenal-store.jpg | 9da3fa009f9ef2db5d83f6a78853711cf54102932536137f99ab0a0ecd84d32d |
+| build/os/store.png | b97320557e3ae4635b29517d77617a0e11599cbcca805c02f8e0dabfd8f7ef53 | arsenal-store.webp | 5f5d4fc317051b4e2b4816aeeab1592170bf47beaf11f14bf6f6c39f2a409b39 |
+| build/os/store.png | b97320557e3ae4635b29517d77617a0e11599cbcca805c02f8e0dabfd8f7ef53 | arsenal-store-800.webp | 60c0dc7fe29c88cc05f1e46ac26f0d4426bf7635a09908b887538fcf56ae4f30 |
+| build/os/aim.png | 4c75ecc96b07bbc5168e8bbf98eb25471841cd26811e572797bce9dddffe90a5 | arsenal-crossbow.jpg | afc09eb9c146aad9338682bd6af21db9896cfeda5b2d5082f95d7b2c9ce6acea |
+| build/os/aim.png | 4c75ecc96b07bbc5168e8bbf98eb25471841cd26811e572797bce9dddffe90a5 | arsenal-crossbow.webp | 2cb05ad8756b8cf60a3e45d8606767c3acdbf743916416c64108369a150a7c88 |
+| build/os/aim.png | 4c75ecc96b07bbc5168e8bbf98eb25471841cd26811e572797bce9dddffe90a5 | arsenal-crossbow-800.webp | 45b713983225dcc9c2d83b6d4e2207e6283865728c5904fcbdc3ea47baf39ab8 |
+| build/os/pack.png | f23c6d14eadcf94e8ebe299a71a27aa7bb7875c7b40f9e261047c41abc1f8e95 | arsenal-backpack.jpg | d715cf5b804ad4eca94bb84c158f05b618c17cc0da3372d6f06dff36183ca4f5 |
+| build/os/pack.png | f23c6d14eadcf94e8ebe299a71a27aa7bb7875c7b40f9e261047c41abc1f8e95 | arsenal-backpack.webp | e27be13fb86866807af4bc733b80e965739523b4aa21013a5acc0139567053fb |
+| build/os/pack.png | f23c6d14eadcf94e8ebe299a71a27aa7bb7875c7b40f9e261047c41abc1f8e95 | arsenal-backpack-800.webp | c03c93537df21aef0f95c9de6b3c7e1eb9ede51b62bd0f3d1c1d289cf125e3fa |
 | walnut.jpg | f9e8e97b13c97d5bf2ad2c08bfa6a9dd0c44daf7c0b58381e0fb873812d2a22e | walnut.webp | f5540ab1acddae98de2cc0cf49454a307ce197661f3f427c2d25deaf279c3e24 |
 
 ## Signup QR code

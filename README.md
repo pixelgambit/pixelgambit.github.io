@@ -6,7 +6,7 @@ The Pixel Gambit website, served by GitHub Pages at https://pixelgambit.github.i
 - `fastline/`: Fastline tester page
 - `fastline/privacy/`: Fastline privacy policy (use this URL in the Play listing)
 - `monster-bound/`: Monster Bound game and tester page
-- `monster-bound/how-to-play/`: Classic rules, worked binding example and labelled Special Arsenal preview
+- `monster-bound/how-to-play/`: Classic rules, worked binding example and the Special Arsenal rules
 - `monster-bound/screenshots/`: gameplay screenshots and full-size viewer
 - `monster-bound/news/`: full development updates and previews
 - `monster-bound/privacy/`: Monster Bound privacy policy
@@ -20,7 +20,7 @@ Plain HTML and CSS, no build step.
 - robots.txt advertises sitemap.xml. Add or remove sitemap URLs when public pages change. Use the canonical HTTPS directory URLs and accurate modification dates only if maintaining lastmod.
 - Keep page titles, descriptions, canonical URLs, sharing metadata and JSON-LD consistent with visible content. Update the Monster Bound testing copy and structured data together when its release status changes.
 - Do not add fabricated ratings or reviews to satisfy app rich-result requirements.
-- Screenshots use responsive WebP with JPG fallback. Fonts use WOFF2 with TTF fallback. Keep the asset source/licence/hash records alongside regenerated files.
+- Screenshots are real in-game screens with the official look (Vintage deck, blue back, Green Felt, tips and hints off; see assets/monster-bound/OPTIMIZATION.md). Screenshots use responsive WebP with JPG fallback. Fonts use WOFF2 with TTF fallback. Keep the asset source/licence/hash records alongside regenerated files.
 - After publishing SEO changes, submit the sitemap in Search Console, inspect the page URL, and test the deployed page with Google's Rich Results Test and PageSpeed Insights.
 
 ## Visitor experience upkeep
@@ -43,4 +43,4 @@ Plain HTML and CSS, no build step.
 
 - Homepage signup follows the trailer. Keep the three installation steps visible; troubleshooting and return-link/QR tools live under Need help installing? (#test-help). Card explanations use native details rows, with no JavaScript required to expand them.
 
-- Keep the How to Play guide consistent with the game rules. Its Special Arsenal section is labelled as a next-update preview until release is confirmed; update it together with the news and launch copy. The homepage keeps only a brief gameplay introduction.
+- Keep the How to Play guide consistent with the game rules. Special Arsenal is out in the test build (since 0.0.129, 2026-12-03); its rules there must match `scripts/rules/arsenal.gd` and `scripts/ui/rules_text.gd` in the game repo. Update them together with the news copy whenever Arsenal changes. The homepage keeps only a brief gameplay introduction.

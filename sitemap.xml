@@ -22,12 +22,14 @@
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/victory.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/run-report.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/settings.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/arsenal-crossbow.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/arsenal-backpack.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://pixelgambit.github.io/monster-bound/news/</loc>
-    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/next-update-2026-12-01/special-arsenal.jpg</image:loc></image:image>
-    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/next-update-2026-12-01/backpack.jpg</image:loc></image:image>
-    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/next-update-2026-12-01/crossbow-aim.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/arsenal-store.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/arsenal-crossbow.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/arsenal-backpack.jpg</image:loc></image:image>
     <image:image><image:loc>https://pixelgambit.github.io/assets/monster-bound/next-update-2026-12-01/vintage-no-credit.jpg</image:loc></image:image>
   </url>
   <url>
