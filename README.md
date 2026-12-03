@@ -3,7 +3,7 @@
 The Pixel Gambit website, served by GitHub Pages at https://pixelgambit.co.za/ (the repository is still pixelgambit/pixelgambit.github.io; the old github.io address redirects).
 
 - `index.html`: home page listing apps looking for testers
-- `fastline/`: Fastline tester page
+- `fastline/`: Fastline tester page, in Fastline's own wood look (`fastline/fastline.css`, loaded after `mb.css`; light maple, dark walnut following the visitor's setting)
 - `fastline/privacy/`: Fastline privacy policy (use this URL in the Play listing)
 - `monster-bound/`: Monster Bound game and tester page
 - `monster-bound/how-to-play/`: Classic rules, worked binding example and the Special Arsenal rules

@@ -1,0 +1,158 @@
+/* Fastline pages: the app's own wood look (docs/design/wood in the Fastline repo).
+   Loaded after mb.css, which still supplies layout; everything visual is restyled here.
+   Light is a maple board with oak panels; dark follows the phone into walnut. */
+
+@font-face { font-family: "Literata"; src: url("../assets/fastline/fonts/literata-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("../assets/fastline/fonts/literata-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("../assets/fastline/fonts/literata-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito Sans"; src: url("../assets/fastline/fonts/nunito-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito Sans"; src: url("../assets/fastline/fonts/nunito-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Nunito Sans"; src: url("../assets/fastline/fonts/nunito-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+body.mb.fl {
+  --fl-ink: #3a2617;
+  --fl-muted: #5a3d24;
+  --fl-label: #7a5634;
+  --fl-accent: #8a5a1c;
+  --fl-line: rgba(90, 58, 28, .22);
+  --fl-panel-edge: rgba(110, 72, 36, .30);
+  --fl-panel-wash: linear-gradient(180deg, rgba(255, 251, 242, .82), rgba(250, 240, 222, .76));
+  --fl-page: url("../assets/fastline/wood/maple.webp");
+  --fl-panel: url("../assets/fastline/wood/oak.webp");
+  --fl-strip: url("../assets/fastline/wood/walnut_warm.webp");
+  --fl-strip-edge: #8a5a1c;
+  --fl-strip-ink: #f1e4cc;
+  --fl-btn: url("../assets/fastline/wood/walnut_warm.webp");
+  --fl-btn-ink: #fbf1de;
+  --fl-btn-edge: #2a180c;
+  --fl-btn2-bg: rgba(255, 249, 236, .82);
+  --fl-btn2-ink: #4a2e18;
+  --fl-note: rgba(255, 246, 226, .86);
+  --fl-shadow: 0 2px 0 rgba(90, 58, 28, .18), 0 10px 22px rgba(70, 42, 18, .16);
+  /* The shared style.css components read these. */
+  --bg: #e9d3ad; --surface: #fbf4e6; --text: var(--fl-ink); --muted: var(--fl-muted);
+  --border: var(--fl-line); --accent: var(--fl-accent); --accent-text: #fbf1de; --accent-soft: rgba(138, 90, 28, .12);
+  --warn-soft: var(--fl-note); --warn-border: var(--fl-panel-edge);
+
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--fl-ink);
+  background: linear-gradient(rgba(255, 246, 228, .16), rgba(120, 80, 40, .08)), var(--fl-page) center top / 520px repeat, #e9d3ad;
+}
+
+@media (prefers-color-scheme: dark) {
+  body.mb.fl {
+    --fl-ink: #f1e8d8;
+    --fl-muted: #ddcba9;
+    --fl-label: #e2bd6f;
+    --fl-accent: #e2bd6f;
+    --fl-line: rgba(226, 189, 111, .22);
+    --fl-panel-edge: rgba(169, 122, 52, .75);
+    --fl-panel-wash: linear-gradient(180deg, rgba(40, 26, 16, .35), rgba(28, 18, 11, .55));
+    --fl-page: url("../assets/fastline/wood/walnut_warm.webp");
+    --fl-panel: url("../assets/fastline/wood/walnut_deep.webp");
+    --fl-strip: url("../assets/fastline/wood/walnut_deep.webp");
+    --fl-strip-edge: #a97a34;
+    --fl-strip-ink: #f1e4cc;
+    --fl-btn: url("../assets/fastline/wood/oak.webp");
+    --fl-btn-ink: #2b1a0d;
+    --fl-btn-edge: #8a6238;
+    --fl-btn2-bg: rgba(20, 12, 7, .55);
+    --fl-btn2-ink: #f1e8d8;
+    --fl-note: rgba(28, 18, 11, .72);
+    --fl-shadow: 0 2px 0 rgba(0, 0, 0, .35), 0 12px 26px rgba(0, 0, 0, .40);
+    --bg: #4a3322; --surface: #2a1a10; --accent-text: #2b1a0d; --accent-soft: rgba(226, 189, 111, .14);
+    background: linear-gradient(rgba(30, 18, 10, .10), rgba(20, 12, 6, .30)), var(--fl-page) center top / 520px repeat, #4a3322;
+  }
+}
+
+body.mb.fl a { color: var(--fl-accent); text-underline-offset: 3px; }
+body.mb.fl a:hover { color: var(--fl-ink); }
+
+/* Header and footer: a strip of darker wood with an edge, like the app's tab bar. */
+body.mb.fl .mb-header {
+  background: linear-gradient(rgba(30, 18, 10, .25), rgba(30, 18, 10, .40)), var(--fl-strip) center / 420px repeat;
+  border-bottom: 2px solid var(--fl-strip-edge);
+  box-shadow: 0 4px 14px rgba(40, 24, 10, .25);
+}
+body.mb.fl .mb-brand, body.mb.fl .mb-header nav a { color: var(--fl-strip-ink) !important; font-family: "Nunito Sans", sans-serif; }
+body.mb.fl .mb-header nav a { font-size: .95rem; letter-spacing: 0; text-transform: none; margin-right: 0; }
+body.mb.fl .mb-header nav a:hover { color: #fff3d6 !important; opacity: 1; }
+body.mb.fl .mb-brand .pg-mark { border-color: var(--fl-strip-ink); color: var(--fl-strip-ink); }
+body.mb.fl .mb-header a:focus-visible, body.mb.fl .mb-btn:focus-visible, body.mb.fl .mb-footer a:focus-visible { outline: 2px solid var(--fl-accent); outline-offset: 4px; }
+
+body.mb.fl .mb-footer {
+  border-top: 2px solid var(--fl-strip-edge);
+  background: linear-gradient(rgba(30, 18, 10, .25), rgba(30, 18, 10, .40)), var(--fl-strip) center / 420px repeat;
+  color: var(--fl-strip-ink);
+}
+body.mb.fl .mb-footer a { color: var(--fl-strip-ink) !important; }
+
+/* Hero: no Monster Bound vignette or fade, just the board. */
+body.mb.fl .mb-hero { background: none; }
+body.mb.fl .mb-hero::after { content: none; }
+body.mb.fl .mb-title {
+  font-family: "Literata", Georgia, serif; font-weight: 700; letter-spacing: 0;
+  background: none; -webkit-background-clip: initial; background-clip: initial; color: var(--fl-ink); filter: none;
+}
+body.mb.fl .mb-hero-short .mb-eyebrow { font-family: "Nunito Sans", sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--fl-label); }
+body.mb.fl .pg-lede { color: var(--fl-muted); font-size: 1.12rem; }
+body.mb.fl .pg-tag {
+  font-size: .85rem; letter-spacing: 0; text-transform: none; color: var(--fl-ink);
+  background: var(--fl-btn2-bg); border: 1px solid var(--fl-panel-edge);
+}
+body.mb.fl .fl-icon { box-shadow: 0 3px 0 rgba(60, 36, 16, .25), 0 10px 22px rgba(60, 36, 16, .25); }
+
+/* Headings: Literata, sentence case. */
+body.mb.fl h2, body.mb.fl .fl-content h2 {
+  font-family: "Literata", Georgia, serif; font-weight: 700; color: var(--fl-ink);
+  font-size: 1.55rem; letter-spacing: 0; text-transform: none;
+}
+body.mb.fl .mb-policy h2 { font-size: 1.2rem; letter-spacing: 0; color: var(--fl-ink); }
+
+/* Panels: planed oak (light) or smoked walnut (dark) under a wash, resting on the board. */
+body.mb.fl .card, body.mb.fl .mb-panel, body.mb.fl table.controls {
+  background: var(--fl-panel-wash), var(--fl-panel) center / 420px repeat;
+  border: 1px solid var(--fl-panel-edge);
+  border-radius: 18px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), var(--fl-shadow);
+  color: var(--fl-ink);
+}
+body.mb.fl .facts strong, body.mb.fl ol.steps strong, body.mb.fl .note strong, body.mb.fl .mb-policy strong { color: var(--fl-ink); }
+body.mb.fl .facts strong { font-family: "Literata", Georgia, serif; font-size: 1.1rem; }
+body.mb.fl .facts p, body.mb.fl ol.steps p { color: var(--fl-muted); }
+body.mb.fl table.controls th { color: var(--fl-label); letter-spacing: 0; font-weight: 700; }
+body.mb.fl table.controls th, body.mb.fl table.controls td { border-bottom-color: var(--fl-line); }
+body.mb.fl .note { background: var(--fl-note); border: 1px solid var(--fl-panel-edge); }
+body.mb.fl .mb-policy, body.mb.fl .mb-policy p, body.mb.fl .mb-policy ul { color: var(--fl-ink); }
+body.mb.fl .mb-updated { color: var(--fl-muted); }
+
+/* Step numbers are little raised blocks of the opposite wood. */
+body.mb.fl ol.steps li::before {
+  background: var(--fl-btn) center / 200px; color: var(--fl-btn-ink);
+  border: 1px solid var(--fl-btn-edge); box-shadow: 0 2px 0 var(--fl-btn-edge);
+  font-family: "Literata", Georgia, serif;
+}
+
+body.mb.fl .shots img { border: 1px solid var(--fl-panel-edge); box-shadow: var(--fl-shadow); }
+
+/* Buttons: Fastline's own wood blocks. Sentence case, 14px corners, no gold. */
+body.mb.fl .mb-btn {
+  min-height: 52px; padding: 0 26px; border-radius: 14px;
+  font-family: "Nunito Sans", sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: 0; text-transform: none;
+  color: var(--fl-btn2-ink) !important;
+  background: var(--fl-btn2-bg);
+  border: 1px solid var(--fl-panel-edge);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 2px 0 rgba(60, 36, 16, .25);
+}
+body.mb.fl .mb-btn.gold {
+  color: var(--fl-btn-ink) !important;
+  background: var(--fl-btn) center / 300px;
+  border: 1px solid var(--fl-btn-edge);
+  box-shadow: inset 0 1px 0 rgba(255, 225, 180, .3), 0 3px 0 var(--fl-btn-edge), 0 6px 12px rgba(60, 36, 16, .28);
+}
+body.mb.fl .mb-btn.small { min-height: 46px; padding: 0 20px; font-size: .95rem; }
+body.mb.fl .mb-btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
+body.mb.fl .mb-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--fl-btn-edge); }
+@media (prefers-reduced-motion: reduce) { body.mb.fl .mb-btn:hover, body.mb.fl .mb-btn:active { transform: none; } }
