@@ -658,3 +658,14 @@ body.mb .mb-guide h2 { text-align: left; letter-spacing: .06em; }
   .pg-app .pg-desc-full, .pg-app .pg-tags { display: none; }
   .pg-app .pg-desc-short { display: block; grid-column: 1 / -1; margin: 0; font-size: .95rem; line-height: 1.5; }
 }
+
+/* Guides: card tables, button rows and article byline (2026-12-03). */
+.mb-btn-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.mb-table-scroll { overflow-x: auto; margin: 18px 0; border: 1px solid var(--mb-line); border-radius: 12px; }
+.mb-card-table { width: 100%; border-collapse: collapse; background: var(--mb-panel); font-size: .95rem; }
+.mb-card-table th, .mb-card-table td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--mb-line); color: var(--mb-muted); }
+.mb-card-table thead th { color: var(--mb-gold-hi); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; background: var(--mb-panel-2); white-space: nowrap; }
+.mb-card-table tbody th { color: var(--mb-cream); font-weight: 700; }
+.mb-card-table tbody tr:last-child th, .mb-card-table tbody tr:last-child td { border-bottom: 0; }
+.mb-guide .mb-updated { color: var(--mb-muted); font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; }
+@media (max-width: 600px) { .mb-card-table { font-size: .88rem; } .mb-card-table th, .mb-card-table td { padding: 9px 10px; } }
