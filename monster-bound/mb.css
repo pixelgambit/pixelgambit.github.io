@@ -644,7 +644,7 @@ body.mb .mb-guide h2 { text-align: left; letter-spacing: .06em; }
 
 /* The game title keeps its own lettering; open testing is marked beside its card. */
 .pg-apps { padding-inline: 18px; }
-.pg-app-monster-bound { position: relative; }
+.pg-app-monster-bound, .pg-app-fastline { position: relative; }
 .pg-app-monster-bound h3 { font-family: "Cinzel Decorative", "Cinzel Fallback", "Noto Serif", serif; font-weight: 700; }
 .pg-testing-dot { position: absolute; left: -18px; top: 50%; transform: translateY(-50%); }
 

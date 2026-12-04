@@ -199,3 +199,15 @@ body.mb.fl ::-webkit-scrollbar-corner { background: transparent; }
 }
 /* Room between the screenshots and the bar under them. */
 body.mb.fl .shots { padding-bottom: 14px; }
+
+/* The join section: Monster Bound's test layout in Fastline's wood. */
+body.mb.fl .fl-status { display: flex; gap: 14px; align-items: center; }
+body.mb.fl .fl-status p { margin: 0; }
+body.mb.fl .fl-status .dot { flex: none; width: 12px; height: 12px; border-radius: 50%; background: #3fa83a; box-shadow: 0 0 0 5px rgba(63, 168, 58, .18); }
+body.mb.fl .fl-step-action { margin-top: 12px; }
+body.mb.fl .fl-help { margin-top: 18px; padding: 16px 20px; }
+body.mb.fl .fl-help summary { cursor: pointer; min-height: 32px; align-content: center; font-weight: 700; color: var(--fl-ink); }
+body.mb.fl .fl-help summary:focus-visible { outline: 2px solid var(--fl-accent); outline-offset: 4px; }
+body.mb.fl .fl-help-item { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--fl-line); }
+body.mb.fl .fl-help-item summary { font-weight: 600; }
+body.mb.fl .fl-help-item p { margin: 10px 0 0; color: var(--fl-muted); }
