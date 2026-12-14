@@ -669,3 +669,12 @@ body.mb .mb-guide h2 { text-align: left; letter-spacing: .06em; }
 .mb-card-table tbody tr:last-child th, .mb-card-table tbody tr:last-child td { border-bottom: 0; }
 .mb-guide .mb-updated { color: var(--mb-muted); font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; }
 @media (max-width: 600px) { .mb-card-table { font-size: .88rem; } .mb-card-table th, .mb-card-table td { padding: 9px 10px; } }
+
+/* Official Google Play badge (launch, 2026-12-14). The PNG includes Google's own clear space; never crop or recolour it. */
+.mb-play-badge { display: inline-block; line-height: 0; border-radius: 10px; }
+.mb-play-badge img { display: block; width: 194px; height: auto; }
+.mb-play-badge:focus-visible { outline: 2px solid var(--mb-gold-hi); outline-offset: 2px; }
+.mb-bottom-actions .mb-play-badge { margin-top: -6px; }
+.mb-play-badge-large img { width: 248px; }
+.mb-get-game { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 28px 40px; max-width: 760px; margin: 0 auto; }
+.pg-launch { margin: 22px 0 0; text-align: center; }
