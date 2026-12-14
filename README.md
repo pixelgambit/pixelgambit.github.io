@@ -10,6 +10,12 @@ The Pixel Gambit website, served by GitHub Pages at https://pixelgambit.co.za/ (
 - `monster-bound/screenshots/`: gameplay screenshots and full-size viewer
 - `monster-bound/news/`: full development updates and previews
 - `monster-bound/privacy/`: Monster Bound privacy policy
+- `about/` and `contact/`: who we are, and how to reach us (email, Discord, YouTube, what to put in a bug report)
+
+## AdSense
+
+- The AdSense script (`adsbygoogle.js`, ca-pub-9483376890601243) goes only on pages with real content of our own: home, About, the Monster Bound and Fastline pages and the guides. It is deliberately left off the privacy policies, Contact, 404, Gallery and Screenshots, which are policy text or mostly images, because ads on pages without publisher content count against the site in AdSense review.
+- AdSense turned the site down for "low-value content" on 13 Dec 2026. The home page now links every guide (`#guides`) with a summary, so a reviewer starting there finds the long-form pages. New articles should be linked from that section too.
 
 Monster Bound pages point to the store page https://play.google.com/store/apps/details?id=com.pixelgambit.monsterbound (launched 2026-12-14). Fastline still points testers at the Google Group: https://groups.google.com/g/pixelgambit-testers
 
