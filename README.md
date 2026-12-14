@@ -6,6 +6,7 @@ The Pixel Gambit website, served by GitHub Pages at https://pixelgambit.co.za/ (
 - `fastline/`: Fastline tester page, in Fastline's own wood look (`fastline/fastline.css`, loaded after `mb.css`; light maple, dark walnut following the visitor's setting)
 - `fastline/privacy/`: Fastline privacy policy (use this URL in the Play listing)
 - `monster-bound/`: Monster Bound game page (out on Google Play since 2026-12-14)
+- `monster-bound/run-report/`: Learn from every run, reading the run report and Records
 - `monster-bound/how-to-play/`: Classic rules, worked binding example and the Special Arsenal rules
 - `monster-bound/screenshots/`: gameplay screenshots and full-size viewer
 - `monster-bound/news/`: full development updates and previews
